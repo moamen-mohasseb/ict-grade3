@@ -91,11 +91,51 @@ html[data-language="en"] .local-student-label{text-align:center}
 @media(max-width:470px){.coverage-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.coverage-head{align-items:flex-start}.coverage-number{font-size:1.55rem;padding:8px 12px}.answer-summary{grid-template-columns:1fr}.word-bank{grid-template-columns:repeat(2,minmax(0,1fr))}.word-bank .answer{overflow-wrap:anywhere}}
 
 </style>
+<style>
+/* Parent dashboard */
+.parent-shell{max-width:1180px;margin:auto;min-width:0;overflow-wrap:anywhere}
+.parent-shell .page-heading{margin-bottom:20px}.parent-print{white-space:nowrap}
+.parent-overview{padding:24px;background:#173f47;color:white;border-radius:22px;margin-bottom:20px}
+.parent-student{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.parent-student h2{margin:0 0 3px;font-size:1.65rem}.parent-student p{margin:0;color:#cfe7e7}
+.parent-student-icon{font-size:30px;width:60px;height:60px;background:#ffffff1a;border-radius:18px;display:grid;place-items:center;flex:none}
+.parent-kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.parent-kpi{background:#fff;color:var(--ink);border-radius:14px;padding:15px 12px;display:flex;flex-direction:column;gap:5px;min-width:0}
+.parent-kpi span{font-weight:700;font-size:.88rem;color:#536a70}.parent-kpi strong{font-size:1.75rem;line-height:1.2;font-variant-numeric:tabular-nums}.parent-kpi small{color:#60777c;line-height:1.4}
+.parent-kpi.warn-kpi strong,.parent-warn{color:#ae5322!important}.parent-positive{color:#087b5f!important}
+.parent-plan{display:flex;align-items:flex-start;gap:13px;background:#fff8e5;border:1px solid #efdfa9;border-radius:17px;padding:18px;margin-bottom:24px}
+.parent-plan>span{font-size:27px}.parent-plan h3,.parent-plan p{margin:0 0 4px}.parent-plan ol{padding-inline-start:22px;margin:8px 0}.parent-plan li{margin:3px 0}.parent-plan button{border:0;background:none;text-decoration:underline;color:#59518b;font-weight:bold;padding:0}.good-plan{background:#e9f8ef;border-color:#c8e9d6}
+.parent-section{margin-bottom:22px;background:#fff;border:1px solid #dce7e4;border-radius:22px;padding:24px;scroll-margin-top:145px}
+.parent-section-title{display:flex;justify-content:space-between;gap:14px;margin-bottom:19px}.parent-section-title h2{margin:0 0 5px;font-size:1.35rem}.parent-section-title p{margin:0;color:var(--muted);font-size:.94rem}
+.parent-lessons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.parent-lesson{border:1px solid #e0eae7;border-inline-start:4px solid var(--lesson-color);border-radius:15px;padding:15px;min-width:0;background:#fbfdfc}
+.parent-lesson-header{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:15px}
+.parent-lesson-header>div{flex:1;min-width:105px}.parent-lesson-header h3{margin:0;font-size:1rem}.parent-lesson-header small{color:var(--muted);font-size:.75rem}
+.parent-lesson-icon{font-size:25px;flex:none}.parent-level{font-weight:700;padding:5px 9px;border-radius:8px;font-size:.72rem;display:inline-block;color:#596d76;background:#e7eeec;line-height:1.3}
+.parent-level.weak{color:#98501d;background:#fdefd8}.parent-level.good{color:#086a77;background:#e0f2f6}.parent-level.strong{color:#126c49;background:#def4e5}.parent-level.limited{color:#74622a;background:#f5f0da}
+.parent-lesson-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.parent-lesson-metrics>div{background:#fff;border-radius:9px;padding:9px 7px;min-width:0}.parent-lesson-metrics small{display:block;color:var(--muted);font-size:.73rem;line-height:1.35;min-height:2.7em}.parent-lesson-metrics strong{display:block;font-size:1.2rem;margin-top:5px;line-height:1.3;font-variant-numeric:tabular-nums}
+.parent-coverage-bar{height:7px;border-radius:999px;overflow:hidden;background:#e2ebe9;margin:13px 0}.parent-coverage-bar i{height:100%;display:block;border-radius:999px;background:var(--lesson-color)}
+.parent-lesson-foot small{display:block;margin-bottom:8px;color:var(--muted)}.parent-lesson-foot .actions{gap:7px}.parent-lesson-foot button{font-size:.8rem;padding:7px 11px}
+.parent-trend-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:16px}.parent-trend-summary>div{background:#f0f7f6;border-radius:13px;padding:14px;display:flex;flex-direction:column;gap:4px}.parent-trend-summary small{color:#4e6970;font-weight:700}.parent-trend-summary strong{font-size:1.8rem;font-variant-numeric:tabular-nums}.parent-trend-summary span{color:#5d7479;font-size:.78rem}
+.parent-trend-chart{display:flex;direction:ltr;align-items:flex-end;gap:8px;background:#f7faf9;border-radius:15px;padding:15px;min-height:175px}.trend-col{flex:1;min-width:0;text-align:center;display:flex;align-items:center;flex-direction:column;gap:4px}.trend-col>strong{font-size:.87rem}.trend-track{position:relative;background:#e3edeb;border-radius:6px 6px 3px 3px;width:70%;max-width:55px;height:112px;overflow:hidden}.trend-track i{position:absolute;bottom:0;left:0;right:0;background:#17a08a;border-radius:6px 6px 0 0}.trend-col small,.trend-col span{font-size:.69rem;line-height:1.3;overflow-wrap:anywhere;color:#5e7177}
+.parent-caption{font-size:.83rem;color:#62767b;margin:10px 0 15px}
+.history-list h3,.parent-exam-details h3{font-size:1.08rem;margin:18px 0 10px}.history-table{border:1px solid #e1e9e7;border-radius:12px;overflow:hidden}
+.history-row{display:grid;grid-template-columns:minmax(110px,2fr) .7fr .65fr .75fr;gap:8px;align-items:center;border-bottom:1px solid #e0e9e6;padding:10px 12px;font-size:.9rem}.history-row:last-child{border-bottom:0}.history-header{background:#f0f6f4;color:var(--muted);font-weight:700;font-size:.77rem}.history-row small{display:block;color:var(--muted);line-height:1.4}.history-row button{font-size:.8rem;padding:6px;min-width:0}.selected-history{outline:2px solid #209d90}
+.parent-exam-details{margin-top:20px;padding-top:6px;border-top:1px solid #e1ebe7;scroll-margin-top:145px}
+.parent-exam-detail-summary{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.parent-exam-detail-summary span{background:#edf6f3;border-radius:8px;padding:6px 10px;font-size:.85rem}
+.parent-error-filters{display:flex;align-items:end;gap:12px;flex-wrap:wrap}.parent-error-filters label{display:flex;flex-direction:column;gap:5px;font-size:.85rem;font-weight:700;flex:1;min-width:150px}.parent-error-filters select{width:100%;max-width:100%;border:1px solid #d2e0dc;border-radius:9px;background:#fff;padding:10px;color:var(--ink)}.parent-error-filters button{min-height:44px}
+.parent-error-detail{border:1px solid #e9dfca;border-inline-start:4px solid #dca94f;border-radius:12px;margin:8px 0;background:#fffdfa;overflow:hidden}.parent-error-detail.resolved{border-color:#daeae1;border-inline-start-color:#41a17a;background:#fbfefc}.parent-error-detail summary{cursor:pointer;padding:12px;position:relative}.parent-error-detail summary:focus-visible{outline:2px solid #d8a927;outline-offset:-2px}.parent-error-detail summary>span:first-child{font-size:.8rem;font-weight:bold;color:var(--muted)}.parent-question-copy{display:block;font-size:1rem;font-weight:700;margin:5px 0}.parent-error-count{display:block;color:#826944;font-size:.79rem}.parent-detail-body{padding:12px;border-top:1px solid #e8e8dd}.parent-detail-body .q-picture{max-height:220px;width:auto;max-width:100%;margin:0 auto 10px;object-fit:contain}.parent-detail-body .actions{gap:8px}
+.legacy-question{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px;border-bottom:1px solid #e4eeeb;font-size:.9rem}.legacy-question .localized-content{flex:1;min-width:120px}.parent-empty{text-align:center;padding:22px;background:#f7faf9;border-radius:12px}.parent-empty>div{font-size:26px}.parent-empty h3{margin:6px 0}.parent-empty p{color:var(--muted);margin:0 0 12px}.parent-privacy{color:#61767b;font-size:.82rem;padding:0 5px}
+@media(max-width:960px){.topbar{gap:10px}.tabs button{padding-inline:9px}.parent-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){.parent-shell .page-heading{align-items:flex-start;flex-wrap:wrap}.parent-overview,.parent-section{padding:15px;border-radius:16px}.parent-kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.parent-kpi{padding:12px 10px}.parent-kpi strong{font-size:1.5rem}.parent-lessons{grid-template-columns:1fr}.parent-trend-summary{grid-template-columns:1fr;gap:7px}.parent-trend-summary>div{padding:10px 12px}.parent-trend-summary strong{font-size:1.5rem}.parent-trend-chart{gap:4px;padding:9px}.trend-col>strong{font-size:.72rem}.trend-col small,.trend-col span{font-size:.60rem}.history-row{grid-template-columns:minmax(76px,1.55fr) .6fr .5fr .65fr;gap:4px;padding:9px 7px;font-size:.79rem}.history-row small{font-size:.65rem}.history-header{font-size:.67rem}.tabs button{font-size:.72rem;padding:7px 2px;min-width:0}.parent-error-filters label{min-width:125px}}
+@media print{body{background:white;color:#111;font-size:11pt}.topbar,footer,#toast,.parent-shell button,.parent-error-filters,dialog{display:none!important}main,#app{padding:0!important;margin:0!important;max-width:none!important}.parent-overview{background:white!important;color:#111;border:1px solid #bbb;padding:12px}.parent-student p,.parent-kpi small{color:#333}.parent-kpis{grid-template-columns:repeat(5,minmax(0,1fr))}.parent-section{padding:12px;box-shadow:none;margin:12px 0;border:1px solid #aaa}.parent-lessons{grid-template-columns:repeat(2,minmax(0,1fr))}.parent-lesson,.parent-error-detail,.history-row,.parent-trend-summary,.parent-plan{break-inside:avoid}.parent-trend-chart{-webkit-print-color-adjust:exact;print-color-adjust:exact}.parent-kpi,.parent-level,.parent-coverage-bar{-webkit-print-color-adjust:exact;print-color-adjust:exact}.parent-privacy{color:#333}.parent-error-detail summary{padding:8px}}
+
+</style>
 </head>
 <body>
 <header class="topbar">
  <div class="brand" role="button" tabindex="0" id="brand"><div class="brand-mark">ICT<span>✦</span></div><div><strong>ICT Adventure</strong><small>Grade 3 · Block 3</small></div></div>
- <nav class="tabs" aria-label="أقسام الموقع"><button data-view="home" class="active">🏠 <span>الرئيسية</span></button><button data-view="learn">📚 <span>اتعلم</span></button><button data-view="lab">🎨 <span>جرّب</span></button><button data-view="practice">🧩 <span>تدرّب</span></button><button data-view="exam">🏆 <span>اختبار</span></button></nav>
+ <nav class="tabs" aria-label="أقسام الموقع"><button data-view="home" class="active">🏠 <span>الرئيسية</span></button><button data-view="learn">📚 <span>اتعلم</span></button><button data-view="lab">🎨 <span>جرّب</span></button><button data-view="practice">🧩 <span>تدرّب</span></button><button data-view="exam">🏆 <span>اختبار</span></button><button data-view="parent">📊 <span>ولي الأمر</span></button></nav>
  <div class="profile-bar"><label class="language-select-wrap"><span aria-hidden="true">🌐</span><select id="languageSelect" aria-label="Language / اللغة"><option value="ar">العربية</option><option value="en">English</option><option value="mix">مختلط · Mixed</option></select></label><button id="profileBtn" class="profile-button" aria-label="تخصيص اسم المتعلّم وصورته">👤 تخصيص</button><div class="stars" title="عدد الأسئلة التي أجبت عنها بشكل صحيح"><span>⭐</span><strong id="stars">0</strong></div></div>
 </header>
 <main id="app" tabindex="-1"></main>
@@ -656,7 +696,7 @@ function applyLanguage(){
  document.documentElement.dir=locale==='en'?'ltr':'rtl';
  document.documentElement.dataset.language=locale;
  const selector=document.getElementById('languageSelect');selector.value=locale;
- const labels={home:['الرئيسية','Home'],learn:['اتعلم','Learn'],lab:['جرّب','Lab'],practice:['تدرّب','Practice'],exam:['اختبار','Exam']};
+ const labels={home:['الرئيسية','Home'],learn:['اتعلم','Learn'],lab:['جرّب','Lab'],practice:['تدرّب','Practice'],exam:['اختبار','Exam'],parent:['ولي الأمر','Parent']};
  document.querySelectorAll('.tabs [data-view]').forEach(b=>b.querySelector('span').textContent=tr(...labels[b.dataset.view]));
  document.querySelector('.tabs').setAttribute('aria-label',tr('أقسام الموقع','Site sections'));
  document.querySelector('footer span:last-child').textContent=tr('مراجعة خاصة بـ Block 3 · Weeks 1 & 2 · الصفحات المطبوعة 1–22','Block 3 revision · Weeks 1 & 2 · Printed pages 1–22');
@@ -830,7 +870,7 @@ const Profile=(()=>{
  document.addEventListener('click',e=>{if(e.target.closest('#profileBtn'))open();if(e.target.closest('#profileClose'))get('profileDialog').close();if(e.target.closest('#removeProfilePhoto')){draftPhoto='';get('profileFile').value='';preview()}if(e.target.closest('#profileSave'))commit();});
  document.addEventListener('change',e=>{if(e.target.id==='profileFile')setPhoto(e.target.files[0]);if(e.target.id==='profileCrop'&&get('profileFile').files[0])setPhoto(get('profileFile').files[0]);});
  updateHeader();
- return {decorateHome,updateHeader};
+ return {decorateHome,updateHeader,getName:()=>profile.name};
 })();
 
 </script>
@@ -841,8 +881,10 @@ const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const img=(name,alt='صورة من مذكرة ICT',cls='')=>'<img class="'+cls+'" src="'+EMBEDDED_ASSETS[name]+'" data-image="'+name+'" alt="'+esc(alt)+'" loading="lazy">';
 const figure=(name,alt)=>'<div class="art-img">'+img(name,alt)+'</div>';
 const choose=(v,txt,cls='soft')=>'<button class="'+cls+'" data-action="'+v+'">'+txt+'</button>';
-let saved={learned:[],correct:[],wrong:[],best:0,examHistory:[],modelBest:{}};
+let saved={learned:[],correct:[],wrong:[],best:0,examHistory:[],modelBest:{},questionStats:{},legacyBaseline:null};
 try{const v=JSON.parse(localStorage.getItem('ict-adventure-v1'));if(v) saved={...saved,...v}}catch(e){}
+if(!saved.questionStats||typeof saved.questionStats!=='object')saved.questionStats={};
+if(!saved.legacyBaseline)saved.legacyBaseline={correct:[...saved.correct],wrong:[...saved.wrong]};
 function save(){try{localStorage.setItem('ict-adventure-v1',JSON.stringify(saved))}catch(e){}$('#stars').textContent=saved.correct.length;}
 save();
 const app=$('#app');
@@ -858,7 +900,7 @@ function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show'
 function setView(v){
  if(view==='lab'&&v!=='lab'){labRunToken++;cancelAnimationFrame(labAnimation)}
  view=v;document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('active',b.dataset.view===v));
- if(v==='home'){renderHome()}else if(v==='learn'){currentLesson=null;renderLearn()}else if(v==='practice'){if(!practiceList.length) resetPractice();renderPractice()}else if(v==='exam'){renderExam()}else if(v==='lab'){renderLab()}
+ if(v==='home'){renderHome()}else if(v==='learn'){currentLesson=null;renderLearn()}else if(v==='practice'){if(!practiceList.length) resetPractice();renderPractice()}else if(v==='exam'){renderExam()}else if(v==='lab'){renderLab()}else if(v==='parent'){renderParent()}
  window.scrollTo({top:0,behavior:'instant'});
 }
 function heading(title,sub,extra=''){return '<div class="page-heading"><div><h1>'+title+'</h1><p>'+sub+'</p></div>'+extra+'</div>'}
@@ -872,7 +914,15 @@ function renderLearn(){SpeechTutor.stop();app.innerHTML=heading('📚 اختر �
 function pageNums(str){let out=[];str.split(',').forEach(s=>{let a=s.trim().split('–').map(Number);if(a.length===2)for(let n=a[0];n<=a[1];n++)out.push(n);else out.push(a[0])});return [...new Set(out)]}
 function openLesson(id){SpeechTutor.stop();const l=lessons.find(x=>x.id===id);if(!l)return;view='learn';currentLesson=id;document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('active',b.dataset.view==='learn'));app.innerHTML=heading('📚 اتعلّم','Week '+l.week+' · صفحات '+l.pages,choose('learn','كل الدروس','white-btn'))+
  '<section class="lesson-header"><div><span class="tag">Week '+l.week+'</span><h1>'+l.icon+' '+esc(locale==='en'?l.title:l.ar)+'</h1>'+(locale==='mix'?'<h2 class="intro">'+esc(l.title)+'</h2>':'')+'<p class="intro lesson-description">'+content(l.explain,l.intro)+'</p></div>'+figure(l.pic,l.title)+'</section>'+SpeechTutor.toolbar('lesson',l.id)+'<div class="section-head"><h2>أفكار مهمة</h2></div><div class="concept-grid">'+l.cards.map(c=>'<article class="concept"><h3>'+esc(c[0])+'</h3><p>'+content(c[2],c[1])+'</p>'+(c[3]?figure(c[3],c[0]):'')+'</article>').join('')+'</div><div class="tip-box"><span class="tip-icon">💡</span><div><strong>تلميح البطل</strong><p>'+content(l.tip,englishTips[lessons.indexOf(l)])+'</p></div></div><h3>من المذكرة الأصلية</h3><div class="page-gallery">'+pageNums(l.pages).map(n=>'<button data-image="page-'+String(n).padStart(2,'0')+'" data-caption="الصفحة المطبوعة '+n+'">صفحة '+n+'</button>').join('')+'</div><div class="study-actions"><div><strong>جاهز للتحدي؟</strong><p>علّم الدرس كمكتمل ثم تدرّب على أسئلته.</p></div><div class="actions">'+choose('complete',saved.learned.includes(id)?'✓ أكملت الدرس':'أكملت الدرس ⭐','soft')+choose('lesson-practice','تدرّب على الدرس','secondary')+(['shapes','directions','patterns','code'].includes(id)?choose('lab','مختبر الرسم','white-btn'):'')+'</div></div>';window.scrollTo({top:0,behavior:'instant'});}
-function record(q,correct){if(correct){if(!saved.correct.includes(q.id))saved.correct.push(q.id);saved.wrong=saved.wrong.filter(x=>x!==q.id)}else if(!saved.wrong.includes(q.id))saved.wrong.push(q.id);save();}
+function record(q,correct,choice,context){
+ const outcome=choice===null?'unanswered':correct?'correct':'incorrect',now=Date.now();
+ const stat=saved.questionStats[q.id]||{correct:0,incorrect:0,unanswered:0};
+ stat[outcome]=(stat[outcome]||0)+1;stat.lastOutcome=outcome;stat.lastSelected=choice;stat.lastAt=now;stat.lastContext=context;
+ if(outcome!=='correct'){stat.lastErrorOutcome=outcome;stat.lastErrorSelected=choice;stat.lastErrorAt=now}
+ saved.questionStats[q.id]=stat;
+ if(correct){if(!saved.correct.includes(q.id))saved.correct.push(q.id);saved.wrong=saved.wrong.filter(x=>x!==q.id)}else if(!saved.wrong.includes(q.id))saved.wrong.push(q.id);
+ save();
+}
 function selectHTML(id,opts,cur){return '<select id="'+id+'">'+opts.map(v=>'<option value="'+esc(v[0])+'" '+(v[0]===cur?'selected':'')+'>'+esc(v[1])+'</option>').join('')+'</select>'}
 function selectPractice(i){if(checked)return;selected=currentOptions[i];renderPractice();}
 function examClock(){const s=Math.max(0,Math.ceil((exam.deadline-Date.now())/1000));return {s,text:String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}}
@@ -912,12 +962,12 @@ document.addEventListener('click',e=>{
  const ix=e.target.closest('[data-exam-index]');if(ix&&exam){exam.index=Number(ix.dataset.examIndex);renderExam();return}
  const shape=e.target.closest('[data-shape]');if(shape){lab.shape=shape.dataset.shape;renderLab();return}
  const b=e.target.closest('[data-action]');if(!b||b.disabled)return;const a=b.dataset.action;
- if(['home','learn','lab','practice','exam'].includes(a)){setView(a);return}
+ if(['home','learn','lab','practice','exam','parent'].includes(a)){setView(a);return}
  if(a==='start'){openLesson(lessons.find(l=>!saved.learned.includes(l.id))?.id||'basics')}
  if(a==='complete'&&currentLesson){if(!saved.learned.includes(currentLesson)){saved.learned.push(currentLesson);save();toast(tr('رائع! أكملت درسًا جديدًا 🎉','Great! New lesson completed 🎉'));b.textContent=tr('✓ أكملت الدرس','✓ Lesson completed')}else toast(tr('أكملت هذا الدرس بالفعل.','You already completed this lesson.'))}
  if(a==='lesson-practice'){practiceTopic=currentLesson;practiceType='all';practiceSource='all';resetPractice();setView('practice')}
  if(a==='hint'){hinted=true;renderPractice()}
- if(a==='check'&&!checked&&selected!==null){checked=true;const q=practiceList[pIndex],ok=selected===q.answer;pAnswered++;if(ok)pScore++;record(q,ok);renderPractice()}
+ if(a==='check'&&!checked&&selected!==null){checked=true;const q=practiceList[pIndex],ok=selected===q.answer;pAnswered++;if(ok)pScore++;record(q,ok,selected,'practice');renderPractice()}
  if(a==='next-practice'){pIndex++;selected=null;checked=false;hinted=false;currentOptions=practiceList[pIndex]?answerOptions(practiceList[pIndex],true):[];renderPractice()}
  if(a==='redo'){resetPractice();renderPractice()}
  if(a==='mistakes'||a==='clear-filters'){practiceTopic='all';practiceType='all';practiceSource=a==='mistakes'?'mistakes':'all';resetPractice();setView('practice')}
@@ -945,12 +995,13 @@ const sourceOptions=()=>[
  ['outside',tr('خارج نطاق الاختبار (9)','Outside exam scope (9)')],
  ['everything',tr('جميع الأسئلة ('+questions.length+')','All questions ('+questions.length+')')],
  ['mistakes',tr('أخطائي السابقة','My previous mistakes')],
- ...(examMistakes.length?[['exam-errors',tr('أخطاء آخر اختبار','Last exam mistakes')]]:[])
+ ...(examMistakes.length?[['exam-errors',tr('أخطاء آخر اختبار','Last exam mistakes')]]:[]),
+ ...(parentReviewIds.length?[['parent-review',tr('مراجعة ولي الأمر','Parent report review')]]:[])
 ];
 let examMistakes=Array.isArray(saved.examHistory?.[0]?.wrong)?saved.examHistory[0].wrong:[],examChoice=1;
 const modelLabel=m=>m==='random'?tr('اختبار عشوائي','Random exam'):tr('نموذج '+m,'Model '+m);
 const sourceLabel=q=>locale==='en'?q.src:(q.group==='extra'?tr('المراجعة الإضافية · '+q.src.split(' · ').slice(1).join(' · '),''):q.src.replace('Main homework','واجب المذكرة').replace('Main revision','المراجعة النهائية').replace('Main','المذكرة').replace('p. ','ص ').replace('pp. ','ص '));
-const eligibleSource=q=>practiceSource==='everything'||practiceSource==='all'&&q.group!=='outside'||practiceSource==='Extra'&&q.group==='extra'||['homework','revision','lesson','outside'].includes(practiceSource)&&q.group===practiceSource||practiceSource==='mistakes'&&saved.wrong.includes(q.id)||practiceSource==='exam-errors'&&examMistakes.includes(q.id);
+const eligibleSource=q=>practiceSource==='everything'||practiceSource==='all'&&q.group!=='outside'||practiceSource==='Extra'&&q.group==='extra'||['homework','revision','lesson','outside'].includes(practiceSource)&&q.group===practiceSource||practiceSource==='mistakes'&&saved.wrong.includes(q.id)||practiceSource==='exam-errors'&&examMistakes.includes(q.id)||practiceSource==='parent-review'&&parentReviewIds.includes(q.id);
 const answerOptions=(q,practice=false)=>{
  if(practice&&q.group==='extra'&&q.type==='Matching')return shuffle(questions.filter(x=>x.group==='extra'&&x.type==='Matching').map(x=>x.answer));
  if(practice&&q.group==='extra'&&q.type==='Fill in the blank')return shuffle(questions.filter(x=>x.group==='extra'&&x.type==='Fill in the blank').map(x=>x.answer));
@@ -963,7 +1014,7 @@ function coveragePanel(){return '<section class="coverage-panel"><div class="cov
 ['revision','7',tr('مراجعة Scratch ص 45–46','Scratch revision pp. 45–46')],
 ['lesson','30',tr('تدريب على الدروس','Lesson-based practice')],
 ['outside','9',tr('خارج نطاق الاختبار','Outside exam scope')]
-].map(([source,n,label])=>'<button class="coverage-card '+(source==='outside'?'outside':'')+'" data-source="'+source+'"><strong>'+n+'</strong><span>'+label+'</span><small>'+tr('ابدأ التدريب ›','Practice ›')+'</small></button>').join('')+'</div><p class="small-text">'+tr('103 سؤالًا للمقرر + 9 اختيارية لـ Inkscape وGeoGebra؛ لا تدخل الأخيرة في نماذج Mega Quiz.','103 exam-scope questions plus 9 optional Inkscape/GeoGebra questions; the optional questions never enter the Mega Quiz models.')+'</p><div class="actions">'+choose('exam',tr('🏆 7 نماذج + عشوائي','🏆 7 models + random'),'secondary')+choose('all-questions',tr('جميع الأسئلة','All questions'),'white-btn')+'</div></section>'}
+].map(([source,n,label])=>'<button class="coverage-card '+(source==='outside'?'outside':'')+'" data-source="'+source+'"><strong>'+n+'</strong><span>'+label+'</span><small>'+tr('ابدأ التدريب ›','Practice ›')+'</small></button>').join('')+'</div><p class="small-text">'+tr('103 سؤالًا للمقرر + 9 اختيارية لـ Inkscape وGeoGebra؛ لا تدخل الأخيرة في نماذج Mega Quiz.','103 exam-scope questions plus 9 optional Inkscape/GeoGebra questions; the optional questions never enter the Mega Quiz models.')+'</p><div class="actions">'+choose('exam',tr('🏆 7 نماذج + عشوائي','🏆 7 models + random'),'secondary')+choose('all-questions',tr('جميع الأسئلة','All questions'),'white-btn')+choose('parent',tr('📊 تقرير ولي الأمر','📊 Parent report'),'white-btn')+'</div></section>'}
 function resetPractice(){practiceList=shuffle(questions.filter(q=>eligibleSource(q)&&(practiceTopic==='all'||practiceTopic===q.topic)&&(practiceType==='all'||practiceType===q.type)));pIndex=0;selected=null;checked=false;hinted=false;pScore=0;pAnswered=0;currentOptions=practiceList.length?answerOptions(practiceList[0],true):[];}
 function answerSummary(q,sel){
  return '<div class="answer-summary"><div class="answer-summary-item '+(sel===q.answer?'success':'mistake')+'"><small>'+tr('إجابتك','Your answer')+'</small><strong>'+(sel===null?esc(tr('لم تجب','Not answered')):content(arOption(sel),sel))+'</strong></div><div class="answer-summary-item success"><small>'+tr('الإجابة الصحيحة','Correct answer')+'</small><strong>'+content(arOption(q.answer),q.answer)+'</strong></div></div>';
@@ -1016,17 +1067,18 @@ function randomModel(){
 function beginExam(model=examChoice){
  const pool=model==='random'?randomModel():modelQuestions[Number(model)-1];
  if(!pool||pool.length!==15)return;
- exam={model,items:shuffle(pool).map(q=>({q,opts:answerOptions(q),sel:null})),index:0,deadline:Date.now()+30*60*1000};
+ exam={model,items:shuffle(pool).map(q=>({q,opts:answerOptions(q),sel:null})),index:0,startedAt:Date.now(),deadline:Date.now()+30*60*1000};
  examChoice=model;examResult=null;clearInterval(examTick);examTick=setInterval(tick,1000);renderExam();tick();window.scrollTo({top:0,behavior:'instant'});
 }
 function finishExam(auto=false){
  if(!exam)return;const items=exam.items,model=exam.model,score=items.reduce((a,i)=>a+Number(i.sel===i.q.answer),0);
- items.forEach(i=>record(i.q,i.sel===i.q.answer));saved.best=Math.max(saved.best,score);
+ items.forEach(i=>record(i.q,i.sel===i.q.answer,i.sel,'exam'));saved.best=Math.max(saved.best,score);
  examMistakes=items.filter(it=>it.sel!==it.q.answer).map(it=>it.q.id);
- saved.examHistory=[{model,score,at:Date.now(),wrong:examMistakes},...(saved.examHistory||[])].slice(0,30);
+ saved.examHistory=[{model,score,at:Date.now(),wrong:examMistakes,auto,seconds:Math.max(0,Math.min(1800,Math.round((Date.now()-exam.startedAt)/1000))),results:items.map(i=>({id:i.q.id,sel:i.sel,outcome:i.sel===null?'unanswered':i.sel===i.q.answer?'correct':'incorrect'}))},...(saved.examHistory||[])].slice(0,100);
+ parentExamIndex=0;
  saved.modelBest={...(saved.modelBest||{}),[model]:Math.max(saved.modelBest?.[model]??0,score)};save();
  examResult={items,score,auto,model};exam=null;clearInterval(examTick);
- if(view==='exam'){renderExam();window.scrollTo({top:0,behavior:'instant'})}else toast(tr('انتهى الاختبار. يمكنك عرض النتيجة من الاختبار.','Exam finished. View your result in Exam.'));
+ if(view==='exam'){renderExam();window.scrollTo({top:0,behavior:'instant'})}else if(view==='parent'){renderParent();toast(tr('تم تحديث تقرير الاختبار.','Exam report updated.'))}else toast(tr('انتهى الاختبار. يمكنك عرض النتيجة من الاختبار.','Exam finished. View your result in Exam.'));
 }
 function examMenu(){
  const modelButtons=[...modelQuestions.map((_,i)=>i+1),'random'].map((id,i)=>{
@@ -1039,7 +1091,7 @@ function examMenu(){
 function examResults(){
  const r=examResult,wrong=r.items.filter(it=>it.sel!==it.q.answer).length,unanswered=r.items.filter(it=>it.sel===null).length;
  const review=r.items.map((it,i)=>'<details class="review-item '+(it.sel===it.q.answer?'review-correct':'review-wrong')+'" '+(it.sel!==it.q.answer?'open':'')+'><summary><span>'+ (it.sel===it.q.answer?'✅':'❌')+' '+(i+1)+'.</span>'+content(qArabic(it.q),it.q.q)+'</summary>'+(it.q.pic?img(it.q.pic,tr('صورة السؤال','Question diagram'),'q-picture'):'')+answerSummary(it.q,it.sel)+whyExplanation(it.q)+'<div class="review-actions">'+reviewLessonBtn(it.q)+'<button class="soft" data-review-audio="'+it.q.id+'">'+tr('🔊 اقرأ التصحيح','🔊 Read feedback')+'</button></div><div id="review-audio-'+it.q.id+'"></div><div class="source">'+esc(sourceLabel(it.q))+'</div></details>').join('');
- return '<div class="practice-shell"><section class="center-box exam-intro"><div class="medal">'+(r.score>=12?'🏆':'🌟')+'</div><h1>'+tr(r.score>=12?'أنت بطل ICT!':'أحسنت، استمر في التعلم!',r.score>=12?'ICT champion!':'Well done — keep learning!')+'</h1><p>'+modelLabel(r.model)+(r.auto?' · '+tr('انتهى الوقت','Time expired'):'')+'</p><div class="result-score">'+r.score+' / 15</div>'+bar(r.score,15)+'<div class="score-breakdown"><div><strong>'+r.score+'</strong><small>'+tr('صحيحة','Correct')+'</small></div><div><strong>'+(wrong-unanswered)+'</strong><small>'+tr('خطأ','Incorrect')+'</small></div><div><strong>'+unanswered+'</strong><small>'+tr('بلا إجابة','Unanswered')+'</small></div></div><p>'+tr('تدريب وليس درجة رسمية من المدرسة. الخطأ فرصة لتتعلم!','Practice only, not an official school grade. Mistakes help you learn!')+'</p><div class="actions" style="justify-content:center">'+choose('new-exam',tr('اختبار آخر','Another exam'),'secondary')+(wrong?choose('retry-exam-errors',tr('🧠 تدرّب على أخطاء هذا الاختبار','🧠 Retry mistakes from this exam'),'white-btn'):'')+'</div></section><div class="review-list"><h2>'+tr('التصحيح والشرح خطوة بخطوة','Answer review and explanations')+'</h2><p>'+tr('افتح أي سؤال لرؤية إجابتك والإجابة الصحيحة وسببها. الأسئلة الخاطئة مفتوحة تلقائيًا.','Open any question to see your answer, the correct answer and why. Incorrect answers are expanded automatically.')+'</p>'+review+'</div></div>';
+ return '<div class="practice-shell"><section class="center-box exam-intro"><div class="medal">'+(r.score>=12?'🏆':'🌟')+'</div><h1>'+tr(r.score>=12?'أنت بطل ICT!':'أحسنت، استمر في التعلم!',r.score>=12?'ICT champion!':'Well done — keep learning!')+'</h1><p>'+modelLabel(r.model)+(r.auto?' · '+tr('انتهى الوقت','Time expired'):'')+'</p><div class="result-score">'+r.score+' / 15</div>'+bar(r.score,15)+'<div class="score-breakdown"><div><strong>'+r.score+'</strong><small>'+tr('صحيحة','Correct')+'</small></div><div><strong>'+(wrong-unanswered)+'</strong><small>'+tr('خطأ','Incorrect')+'</small></div><div><strong>'+unanswered+'</strong><small>'+tr('بلا إجابة','Unanswered')+'</small></div></div><p>'+tr('تدريب وليس درجة رسمية من المدرسة. الخطأ فرصة لتتعلم!','Practice only, not an official school grade. Mistakes help you learn!')+'</p><div class="actions" style="justify-content:center">'+choose('new-exam',tr('اختبار آخر','Another exam'),'secondary')+(wrong?choose('retry-exam-errors',tr('🧠 تدرّب على أخطاء هذا الاختبار','🧠 Retry mistakes from this exam'),'white-btn'):'')+choose('parent',tr('📊 تقرير ولي الأمر','📊 Parent report'),'white-btn')+'</div></section><div class="review-list"><h2>'+tr('التصحيح والشرح خطوة بخطوة','Answer review and explanations')+'</h2><p>'+tr('افتح أي سؤال لرؤية إجابتك والإجابة الصحيحة وسببها. الأسئلة الخاطئة مفتوحة تلقائيًا.','Open any question to see your answer, the correct answer and why. Incorrect answers are expanded automatically.')+'</p>'+review+'</div></div>';
 }
 function renderExam(){
  SpeechTutor.stop();if(examResult){app.innerHTML=examResults();return}
@@ -1061,9 +1113,109 @@ document.addEventListener('click',e=>{
  if(a==='all-questions'){practiceBySource('everything')}
 });
 
+// Parent report: actual device-local results, never fabricated history.
+let parentTopic='all',parentErrorMode='unresolved',parentReviewIds=[],parentExamIndex=0;
+const qLookup=id=>questions.find(q=>q.id===id);
+const statOf=id=>saved.questionStats[id]||null;
+const knownOutcome=id=>statOf(id)?.lastOutcome||(saved.wrong.includes(id)?'legacy-error':saved.correct.includes(id)?'legacy-correct':null);
+const isCorrectOutcome=x=>x==='correct'||x==='legacy-correct';
+const isUnresolved=id=>['incorrect','unanswered','legacy-error'].includes(knownOutcome(id));
+const hasErrorHistory=id=>{const s=statOf(id);return isUnresolved(id)||!!(s&&(s.incorrect||s.unanswered))||saved.legacyBaseline.wrong.includes(id)};
+const outcomeLabel=x=>({correct:tr('صحيح','Correct'),incorrect:tr('خطأ','Incorrect'),unanswered:tr('بلا إجابة','Unanswered'),'legacy-correct':tr('صحيح سابقًا','Previously correct'),'legacy-error':tr('خطأ أو بلا إجابة سابقًا','Previous error or skip')})[x]||tr('لم يُقيّم','Not assessed');
+const dateLabel=t=>t?new Intl.DateTimeFormat(locale==='en'?'en-GB':'ar-EG',{dateStyle:'medium',timeStyle:'short'}).format(new Date(t)):'—';
+const dayLabel=t=>t?new Intl.DateTimeFormat(locale==='en'?'en-GB':'ar-EG',{month:'short',day:'numeric'}).format(new Date(t)):'—';
+const pct=(n,d)=>d?Math.round(100*n/d):null;
+const deltaLabel=n=>n==null?'—':n===0?'0':(n>0?'+':'−')+Math.abs(n);
+function lessonStats(id){
+ const qs=activeQuestions.filter(q=>q.topic===id),known=qs.filter(q=>knownOutcome(q.id));
+ const correct=known.filter(q=>isCorrectOutcome(knownOutcome(q.id))).length;
+ const errors=known.filter(q=>isUnresolved(q.id)).length;
+ const answered=qs.reduce((acc,q)=>{const s=statOf(q.id);return acc+(s?s.correct+s.incorrect:0)},0);
+ const hits=qs.reduce((acc,q)=>acc+(statOf(q.id)?.correct||0),0);
+ const lastAt=Math.max(0,...qs.map(q=>statOf(q.id)?.lastAt||0));
+ let level=known.length===0?'none':known.length<3?'limited':pct(correct,known.length)<70?'weak':pct(correct,known.length)<85?'good':'strong';
+ return {id,qs,known,correct,errors,answerAccuracy:pct(hits,answered),answered,lastAt,level,score:pct(correct,known.length)};
+}
+function levelLabel(l){
+ return ({none:tr('لم يُقيّم بعد','Not assessed'),limited:tr('بيانات قليلة','Early evidence'),weak:tr('يحتاج مراجعة','Needs review'),good:tr('مستوى جيد','Good'),strong:tr('مستوى قوي','Strong')})[l];
+}
+function parentKpi(n,label,sub,cls=''){return '<div class="parent-kpi '+cls+'"><span>'+label+'</span><strong>'+n+'</strong><small>'+sub+'</small></div>'}
+function lessonReportCard(m){
+ const l=lessons.find(l=>l.id===m.id),coverage=pct(m.known.length,m.qs.length);
+ return '<article class="parent-lesson" style="--lesson-color:'+l.color+'"><div class="parent-lesson-header"><span class="parent-lesson-icon">'+l.icon+'</span><div><h3>'+esc(lessonName(l))+'</h3><small>'+tr('ص ','p. ')+esc(l.pages)+' · '+(saved.learned.includes(l.id)?tr('✓ اكتمل الدرس','✓ Lesson completed'):tr('لم يُعلّم كمكتمل','Not marked complete'))+'</small></div><span class="parent-level '+m.level+'">'+levelLabel(m.level)+'</span></div><div class="parent-lesson-metrics"><div><small>'+tr('نتيجة آخر تقييم لكل سؤال','Latest result per assessed question')+'</small><strong>'+(m.score===null?'—':m.score+'%')+'</strong></div><div><small>'+tr('أسئلة تم تقييمها','Questions assessed')+'</small><strong>'+m.known.length+' / '+m.qs.length+'</strong></div><div><small>'+tr('تحتاج مراجعة','Need review')+'</small><strong class="'+(m.errors?'parent-warn':'')+'">'+m.errors+'</strong></div></div><div class="parent-coverage-bar" aria-label="'+tr('نسبة تغطية أسئلة الدرس','Lesson question coverage')+' '+coverage+'%"><i style="width:'+coverage+'%"></i></div><div class="parent-lesson-foot"><small>'+(m.answerAccuracy===null?tr('دقة المحاولات الجديدة: لا بيانات بعد','New-attempt accuracy: no data yet'):tr('دقة المحاولات الجديدة: ','New-attempt accuracy: ')+m.answerAccuracy+'% ('+m.answered+' '+tr('إجابة','answers')+')')+'</small><div class="actions"><button class="soft" data-parent-topic="'+l.id+'">'+tr('عرض الأخطاء','View mistakes')+'</button><button class="white-btn" data-parent-drill="'+l.id+'">'+tr('تدريب الدرس','Practice lesson')+'</button></div></div></article>';
+}
+function recommendationPanel(metrics){
+ const weaknesses=metrics.filter(m=>m.errors).sort((a,b)=>(a.score??100)-(b.score??100)||b.errors-a.errors);
+ const untouched=metrics.filter(m=>!m.known.length);
+ if(!weaknesses.length&&!untouched.length)return '<div class="parent-plan good-plan"><span>🌟</span><div><strong>'+tr('لا توجد أخطاء معلّقة في المقرر الآن','No outstanding exam-scope mistakes right now')+'</strong><p>'+tr('استمر في حل النماذج لتثبيت المعلومات.','Keep taking mock exams to consolidate learning.')+'</p></div></div>';
+ return '<div class="parent-plan"><span>🎯</span><div><h3>'+tr('خطة المراجعة المقترحة','Suggested revision plan')+'</h3>'+(weaknesses.length?'<ol>'+weaknesses.slice(0,3).map(m=>'<li><button data-parent-topic="'+m.id+'">'+esc(topicLabel(m.id))+'</button> · '+m.errors+' '+tr('سؤال يحتاج مراجعة','questions to revisit')+' · '+m.score+'%</li>').join('')+'</ol>':'<p>'+tr('لا توجد أخطاء مسجلة في المقرر حاليًا.','No exam-scope mistakes recorded yet.')+'</p>')+(untouched.length?'<p>'+tr('ابدأ تقييم: ','Start assessing: ')+untouched.map(m=>esc(topicLabel(m.id))).join(locale==='en'?', ':'، ')+'</p>':'')+'</div></div>';
+}
+function examTrend(history){
+ if(!history.length)return '<div class="parent-empty"><div>📈</div><h3>'+tr('لم يُسلّم أي اختبار بعد','No exams submitted yet')+'</h3><p>'+tr('بعد أول اختبار، ستظهر الدرجة هنا، وبعد الاختبار الثاني ستظهر المقارنة.','The first score appears here after submission. Comparison begins after the second exam.')+'</p>'+choose('exam',tr('ابدأ اختبارًا','Start an exam'),'secondary')+'</div>';
+ const chronological=[...history].reverse(),recent=chronological.slice(-8),latest=history[0],prev=history[1],delta=prev?latest.score-prev.score:null;
+ const same=latest.model==='random'?null:history.slice(1).find(h=>h.model===latest.model);const sameDelta=same?latest.score-same.score:null;
+ const bars=recent.map((a,i)=>'<div class="trend-col"><strong>'+a.score+'/15</strong><div class="trend-track"><i style="height:'+Math.round(100*a.score/15)+'%;'+(i===recent.length-1?'background:#8068d9':'')+'"></i></div><small>'+dayLabel(a.at)+'</small><span>'+esc(modelLabel(a.model))+'</span></div>').join('');
+ return '<div class="parent-trend-summary"><div><small>'+tr('آخر اختبار','Latest exam')+'</small><strong>'+latest.score+'/15</strong><span>'+esc(modelLabel(latest.model))+' · '+dateLabel(latest.at)+'</span></div><div><small>'+tr('عن الاختبار السابق','Versus previous exam')+'</small><strong class="'+(delta>0?'parent-positive':delta<0?'parent-warn':'')+'" dir="ltr">'+deltaLabel(delta)+'</strong><span>'+ (prev?tr('فرق الدرجات من 15','Mark difference out of 15'):tr('تحتاج إلى اختبارين للمقارنة','Two exams needed'))+'</span></div><div><small>'+tr('عن آخر محاولة لنفس النموذج','Versus previous attempt of same model')+'</small><strong class="'+(sameDelta>0?'parent-positive':sameDelta<0?'parent-warn':'')+'" dir="ltr">'+deltaLabel(sameDelta)+'</strong><span>'+ (same?dateLabel(same.at):latest.model==='random'?tr('لا ينطبق على الاختبارات العشوائية','Not applicable to random exams'):tr('لا توجد محاولة سابقة','No previous attempt'))+'</span></div></div><div class="parent-trend-chart" role="group" aria-label="'+tr('آخر ثمانية نتائج من 15 من الأقدم إلى الأحدث','Latest eight scores out of 15, oldest to newest')+'">'+bars+'</div><p class="parent-caption">'+tr('الترتيب من الأقدم إلى الأحدث؛ اختلاف الدرجات بين النماذج مؤشر للمتابعة، وليس قياسًا ثابتًا لصعوبتها.','Oldest to newest; differences between models are useful for tracking, but the models can vary in difficulty.')+'</p>';
+}
+function examHistoryTable(history){
+ if(!history.length)return '';
+ const table='<div class="history-list"><h3>'+tr('سجل الاختبارات','Exam history')+'</h3><div class="history-table"><div class="history-row history-header"><span>'+tr('النموذج والتاريخ','Model and date')+'</span><span>'+tr('الدرجة','Score')+'</span><span>'+tr('التغير','Change')+'</span><span>'+tr('التفاصيل','Details')+'</span></div>'+history.map((h,i)=>{
+ const prev=history[i+1],difference=prev?h.score-prev.score:null;
+ return '<div class="history-row"><div><strong>'+esc(modelLabel(h.model))+'</strong><small>'+dateLabel(h.at)+'</small></div><strong>'+h.score+'/15</strong><strong dir="ltr" class="'+(difference>0?'parent-positive':difference<0?'parent-warn':'')+'">'+deltaLabel(difference)+'</strong><button class="soft '+(parentExamIndex===i?'selected-history':'')+'" data-parent-exam="'+i+'" aria-pressed="'+(parentExamIndex===i)+'">'+tr('عرض','View')+'</button></div>';
+ }).join('')+'</div></div>';
+ return table+examHistoryDetails(history[parentExamIndex]||history[0]);
+}
+function examHistoryDetails(h){
+ const items=Array.isArray(h.results)?h.results:null;
+ let detail;
+ if(items){const wrong=items.filter(r=>r.outcome==='incorrect').length,missed=items.filter(r=>r.outcome==='unanswered').length;
+ detail='<div class="parent-exam-detail-summary"><span>✓ '+h.score+' '+tr('صحيح','correct')+'</span><span>✗ '+wrong+' '+tr('خطأ','incorrect')+'</span><span>– '+missed+' '+tr('بلا إجابة','unanswered')+'</span>'+(Number.isFinite(h.seconds)?'<span>⏱ '+Math.floor(h.seconds/60)+':'+String(h.seconds%60).padStart(2,'0')+'</span>':'')+'</div>'+items.map((r,i)=>{
+  const q=qLookup(r.id);if(!q)return '';return '<details class="parent-error-detail '+(r.outcome==='correct'?'resolved':'')+'"><summary><span>'+ (r.outcome==='correct'?'✅':r.outcome==='unanswered'?'⚪':'❌')+' '+(i+1)+'. '+esc(topicLabel(q.topic))+'</span><span class="parent-question-copy">'+content(qArabic(q),q.q)+'</span></summary><div class="parent-detail-body">'+(q.pic?img(q.pic,tr('صورة السؤال','Question diagram'),'q-picture'):'')+answerSummary(q,r.sel??null)+whyExplanation(q)+'<div class="actions">'+reviewLessonBtn(q)+'<button class="soft" data-parent-question="'+q.id+'">'+tr('تدريب هذا السؤال','Practice this question')+'</button></div></div></details>';
+ }).join('');
+ }else{
+   const ids=Array.isArray(h.wrong)?h.wrong:[];
+   detail='<p class="parent-caption">'+tr('هذا الاختبار قبل تحديث التقرير: الدرجة والأسئلة التي لم تُحل بشكل صحيح محفوظة، لكن الإجابات المختارة وتفصيل الخطأ أو عدم الإجابة لم تكن تُحفظ.','This exam predates detailed reporting: the score and missed/incorrect question IDs are available, but the selected answers and error/skip distinction were not saved.')+'</p>'+ids.map(id=>{const q=qLookup(id);return q?'<div class="legacy-question">'+content(qArabic(q),q.q)+' <button class="soft" data-parent-question="'+q.id+'">'+tr('تدريب','Practice')+'</button></div>':''}).join('');
+ }
+ return '<section class="parent-exam-details"><h3>'+tr('تفاصيل ','Details: ')+esc(modelLabel(h.model))+' · '+h.score+'/15</h3>'+detail+'</section>';
+}
+function mistakeReport(){
+ const all=questions.filter(q=>hasErrorHistory(q.id)),unresolved=all.filter(q=>isUnresolved(q.id));
+ const filtered=(parentErrorMode==='history'?all:unresolved).filter(q=>parentTopic==='all'||q.topic===parentTopic).sort((a,b)=>(statOf(b.id)?.lastErrorAt||0)-(statOf(a.id)?.lastErrorAt||0));
+ const controls='<div class="parent-error-filters"><label>'+tr('الدرس','Lesson')+selectHTML('parentTopic',[['all',tr('كل الدروس','All lessons')],...topics.map(t=>[t[0],topicLabel(t[0])])],parentTopic)+'</label><label>'+tr('حالة السؤال','Status')+selectHTML('parentErrorMode',[['unresolved',tr('تحتاج مراجعة ('+unresolved.length+')','Need review ('+unresolved.length+')')],['history',tr('كل الأخطاء السابقة ('+all.length+')','All past mistakes ('+all.length+')')]],parentErrorMode)+'</label><button class="secondary" data-parent-review="'+filtered.map(q=>q.id).join(',')+'" '+(!filtered.length?'disabled':'')+'>'+tr('تدريب الأسئلة المعروضة','Practice these questions')+'</button></div>';
+ const list=filtered.map(q=>{
+  const s=statOf(q.id),resolved=!isUnresolved(q.id),lastType=s?.lastErrorOutcome,hasRecordedError=!!lastType;
+  let selectedCopy=hasRecordedError?(lastType==='unanswered'?esc(tr('لم يُجب','Not answered')):content(arOption(s.lastErrorSelected),s.lastErrorSelected)):esc(tr('لم تُحفظ الإجابة قبل التحديث','Answer not saved before report update'));
+  return '<details class="parent-error-detail '+(resolved?'resolved':'')+'"><summary><span class="error-topic">'+esc(topicLabel(q.topic))+(q.group==='outside'?' · '+tr('اختياري','Optional'):'')+' <small class="parent-level '+(resolved?'strong':'weak')+'">'+(resolved?tr('✓ تم التحسن','✓ Corrected'):tr('للمراجعة','To revisit'))+'</small></span><span class="parent-question-copy">'+content(qArabic(q),q.q)+'</span><span class="parent-error-count">'+(s&&(s.incorrect||s.unanswered)?s.incorrect+' '+tr('خطأ','incorrect')+' · '+s.unanswered+' '+tr('بلا إجابة','skipped'):tr('بيانات سابقة','Legacy record'))+'</span></summary><div class="parent-detail-body">'+(q.pic?img(q.pic,tr('صورة السؤال','Question diagram'),'q-picture'):'')+'<div class="answer-summary"><div class="answer-summary-item mistake"><small>'+tr('آخر إجابة خاطئة / متروكة','Last incorrect / skipped answer')+'</small><strong>'+selectedCopy+'</strong></div><div class="answer-summary-item success"><small>'+tr('الإجابة الصحيحة','Correct answer')+'</small><strong>'+content(arOption(q.answer),q.answer)+'</strong></div></div>'+whyExplanation(q)+'<p class="parent-caption">'+tr('آخر تقييم: ','Latest outcome: ')+outcomeLabel(knownOutcome(q.id))+(s?.lastAt?' · '+dateLabel(s.lastAt):'')+'</p><div class="actions">'+reviewLessonBtn(q)+'<button class="soft" data-parent-question="'+q.id+'">'+tr('تدريب هذا السؤال','Practice this question')+'</button></div><div class="source">'+esc(sourceLabel(q))+'</div></div></details>';
+ }).join('');
+ return controls+'<p class="parent-caption">'+filtered.length+' '+tr('سؤالًا مطابقًا للفلتر. افتح السؤال لرؤية السبب والتصحيح.','questions match the filter. Open a question for its correction and explanation.')+'</p>'+(list||'<div class="parent-empty"><div>✅</div><h3>'+tr('لا توجد أخطاء في هذا العرض','No mistakes in this view')+'</h3><p>'+tr('ستُحدّث القائمة عند حل المزيد من الأسئلة.','This list updates as more questions are attempted.')+'</p></div>');
+}
+function renderParent(){
+ SpeechTutor.stop();
+ const metrics=lessons.map(l=>lessonStats(l.id)),history=(saved.examHistory||[]).filter(h=>Number.isFinite(h.score)&&h.score>=0&&h.score<=15);
+ const known=activeQuestions.filter(q=>knownOutcome(q.id)).length,need=activeQuestions.filter(q=>isUnresolved(q.id)).length;
+ const allStats=activeQuestions.map(q=>statOf(q.id)).filter(Boolean),answers=allStats.reduce((n,s)=>n+s.correct+s.incorrect,0),right=allStats.reduce((n,s)=>n+s.correct,0);
+ const student=Profile.getName()||tr('الطالب / الطالبة','Learner');
+ app.innerHTML='<div class="parent-shell">'+heading('📊 '+tr('تقرير ولي الأمر','Parent report'),tr('متابعة الفهم والتقدم في المادة — البيانات محفوظة على هذا الجهاز فقط.','Track understanding and progress. Data stays on this device.'),'<button class="white-btn parent-print" data-action="parent-print">🖨 '+tr('طباعة / PDF','Print / PDF')+'</button>')+'<section class="parent-overview"><div class="parent-student"><div class="parent-student-icon">🎓</div><div><h2>'+esc(student)+'</h2><p>Grade 3 · Block 3 · '+tr('المقرر حتى ص 22','Exam scope through p. 22')+'</p></div></div><div class="parent-kpis">'+parentKpi(saved.learned.length+'/'+lessons.length,tr('دروس مكتملة','Lessons completed'),tr('حسب علامة أكملت الدرس','Marked complete by learner'))+parentKpi(known+'/'+activeQuestions.length,tr('تغطية أسئلة المقرر','Exam-scope coverage'),tr('أسئلة قيّمت مرة على الأقل','Questions assessed at least once'))+parentKpi(answers?(pct(right,answers)+'%'):'—',tr('دقة الإجابات','Answer accuracy'),answers+' '+tr('إجابة مسجلة بعد التحديث','answers tracked after update'))+parentKpi(need,tr('تحتاج مراجعة','Need review'),tr('أخطاء أو أسئلة بلا إجابة','Errors or unanswered questions'),'warn-kpi')+parentKpi(history.length,tr('اختبارات محفوظة','Saved exams'),tr('أفضل نتيجة: ','Best score: ')+(history.length?Math.max(...history.map(h=>h.score))+'/15':saved.best?saved.best+'/15':'—'))+'</div></section>'+recommendationPanel(metrics)+'<section class="parent-section"><div class="parent-section-title"><div><h2>'+tr('📚 مستوى الطالب في كل درس','📚 Performance by lesson')+'</h2><p>'+tr('النتيجة = آخر إجابات صحيحة ÷ عدد الأسئلة التي تم تقييمها (تشمل المتروكة). التغطية مهمة أيضًا؛ لا تعني النسبة وحدها إتقان الدرس.','Score = latest correct results ÷ assessed questions (including skips). Coverage matters; a percentage alone does not prove mastery.')+'</p></div></div><div class="parent-lessons">'+metrics.map(lessonReportCard).join('')+'</div></section><section class="parent-section" id="parent-progress"><div class="parent-section-title"><div><h2>'+tr('📈 التحسن بين الاختبارات','📈 Exam improvement')+'</h2><p>'+tr('قارن الدرجات وتفاصيل كل محاولة.','Compare scores and inspect each attempt.')+'</p></div></div>'+examTrend(history)+examHistoryTable(history)+'</section><section class="parent-section" id="parent-errors"><div class="parent-section-title"><div><h2>'+tr('🧠 نقاط الضعف والأسئلة الخاطئة','🧠 Weak areas and past mistakes')+'</h2><p>'+tr('القائمة تشمل الأخطاء والإجابات المتروكة. تظهر الأسئلة التي تم تصحيحها ضمن سجل الأخطاء.','Includes incorrect and unanswered questions. Corrected items remain in the mistake history.')+'</p></div></div>'+mistakeReport()+'</section><p class="parent-privacy">'+tr('خصوصية: لا تُرسل نتائج الطالب أو اسمه أو صورته إلى GitHub. يحتفظ الجهاز حتى 100 اختبار حديث. إحصاءات المحاولات والإجابات المختارة تبدأ من هذا التحديث؛ لم تُخترع تفاصيل الاختبارات القديمة. مؤشرات تعليمية وليست تقييمًا رسميًا من المدرسة.','Privacy: results, name and photo are never sent to GitHub. Up to 100 recent exams are kept on this device. Detailed attempt tracking starts with this update; missing historical selections are not invented. Learning indicators, not official school grades.')+'</p></div>';
+}
+function practiceParent(ids){
+ parentReviewIds=[...new Set(ids.filter(id=>qLookup(id)))];practiceBySource('parent-review');
+}
+document.addEventListener('change',e=>{
+ if(e.target.id==='parentTopic'){parentTopic=e.target.value;renderParent();$('#parent-errors')?.scrollIntoView({block:'start'});}
+ if(e.target.id==='parentErrorMode'){parentErrorMode=e.target.value;renderParent();$('#parent-errors')?.scrollIntoView({block:'start'});}
+});
+document.addEventListener('click',e=>{
+ const topic=e.target.closest('[data-parent-topic]');if(topic){parentTopic=topic.dataset.parentTopic;parentErrorMode='unresolved';renderParent();$('#parent-errors')?.scrollIntoView({behavior:'smooth',block:'start'});return}
+ const drill=e.target.closest('[data-parent-drill]');if(drill){practiceTopic=drill.dataset.parentDrill;practiceType='all';practiceSource='all';resetPractice();setView('practice');return}
+ const review=e.target.closest('[data-parent-review]');if(review&&!review.disabled){practiceParent(review.dataset.parentReview.split(','));return}
+ const question=e.target.closest('[data-parent-question]');if(question){practiceParent([question.dataset.parentQuestion]);return}
+ const examDetail=e.target.closest('[data-parent-exam]');if(examDetail){parentExamIndex=Number(examDetail.dataset.parentExam);renderParent();$('.parent-exam-details')?.scrollIntoView({block:'start',behavior:'smooth'});return}
+ if(e.target.closest('[data-action="parent-print"]'))window.print();
+});
+
 const wrapLocale=fn=>function(...args){const result=fn(...args);localizeApp();return result};
 renderHome=wrapLocale(renderHome);renderLearn=wrapLocale(renderLearn);openLesson=wrapLocale(openLesson);
-renderPractice=wrapLocale(renderPractice);renderExam=wrapLocale(renderExam);renderLab=wrapLocale(renderLab);
+renderPractice=wrapLocale(renderPractice);renderExam=wrapLocale(renderExam);renderLab=wrapLocale(renderLab);renderParent=wrapLocale(renderParent);
 function refreshLanguage(){
  applyLanguage();Profile.updateHeader();SpeechTutor.stop();
  const scroll=window.scrollY;
@@ -1072,6 +1224,7 @@ function refreshLanguage(){
  else if(view==='practice')renderPractice();
  else if(view==='exam')renderExam();
  else if(view==='lab')renderLab();
+ else if(view==='parent')renderParent();
  else renderHome();
  window.scrollTo(0,scroll);
 }

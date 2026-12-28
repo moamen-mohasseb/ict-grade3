@@ -28,3 +28,7 @@ Each result shows score out of 15, correct/incorrect/unanswered counts, individu
 ## Privacy and running locally
 
 Open `index.html` in a recent browser. The site is self-contained and includes its lesson images. Use the learner profile to select a name and photo, which remain in browser-local storage. Language, progress, and exam history are local to the device. Speech availability depends on browser/OS voices; no microphone or account is needed.
+
+### Parent report / تقرير ولي الأمر
+
+The new Parent tab tracks the latest result and coverage for each lesson, answer accuracy, unresolved and corrected mistakes, targeted practice, and the last 100 mock exam attempts with score comparisons. Each new exam saves the selected answer and outcome for every question. Legacy scores and mistakes remain available; details not recorded by earlier versions are not fabricated. Student profile and results remain in the current browser's local storage. The report supports Arabic, English and mixed modes and can be printed or saved as PDF using the browser.
