@@ -1,17 +1,30 @@
 # ICT Adventure – Grade 3
 
-A self-contained, static ICT revision website with eight lessons, 95 questions, an interactive Scratch drawing lab, 30-minute practice exam, and Arabic/English text-to-speech.
+Live study site: https://moamen-mohasseb.github.io/ict-grade3/
 
-## Run locally
+Interactive Grade 3 Block 3 revision, with English, Arabic, and bilingual display and speech; a Scratch drawing lab; matching and fill-in cards; and instant practice feedback.
 
-Open `index.html` in a recent browser. No server or dependency installation is needed. The site embeds its lesson images.
+## Coverage audit
 
-## Personalization and privacy
+The official Mega Quiz guidelines specify Block 3, Weeks 1 & 2, printed pages 1–22, theory only, up to 30 minutes and 15 marks. The question bank includes every explicit question from the two supplied sheets, as well as additional questions derived from the lesson content.
 
-Use **تخصيص** to select a learner name and photo. This information stays in browser-local storage and is not part of the repository. Speech availability depends on the browser and installed system voices. Previous learning progress is saved locally on each origin/device.
+| Source | Items | Exam scope |
+|---|---:|---|
+| Extra revision, sections A–D | 60 (20 MCQ, 10 matching, 10 fill, 20 true/false) | Yes |
+| Main homework pp. 12 and 22 | 6 | Yes |
+| Main final revision pp. 45–46, Scratch questions | 7 | Yes, relevant content from pp. 1–22 |
+| Main lesson/classwork questions based on pp. 1–22 | 30 | Yes |
+| Main homework p. 33 and final revision pp. 45, 47, Inkscape/GeoGebra | 9 | No; optional practice only |
+| **Total** | **112** | **103 exam-scope + 9 optional** |
 
-## GitHub Pages
+Every question has a source label, Arabic and English display text, hints and answer explanations. Matching items are adapted to interactive single-pair selection, with the full original definition bank during practice. Fill-in items use the full word bank during practice. The open-ended main homework question (p. 22, Q1) is adapted to a selectable answer, with the original diagram.
 
-If GitHub Pages is available for this repository and its access settings are appropriate, configure Pages to deploy from `main`, root (`/`). Do not commit or publish a child's private photo or name in a publicly accessible repository or site.
+## Mock exams
 
-Coverage: Block 3, Weeks 1–2, printed pages 1–22. Based on the supplied Grade 3 ICT revision material. Mock exam is not an official school exam.
+Seven distinct fixed models (15 items each) collectively cover all 103 in-scope questions, with two repeated items to fill the 105 slots. Each model covers all eight learning areas, the four official question formats, and at least one illustrated question. The random model also covers these areas and formats. The nine optional items cannot appear in an exam.
+
+Each result shows score out of 15, correct/incorrect/unanswered counts, individual correction and explanation, lesson review links, and practice of the last exam's mistakes. These are practice models, not official school exams.
+
+## Privacy and running locally
+
+Open `index.html` in a recent browser. The site is self-contained and includes its lesson images. Use the learner profile to select a name and photo, which remain in browser-local storage. Language, progress, and exam history are local to the device. Speech availability depends on browser/OS voices; no microphone or account is needed.
