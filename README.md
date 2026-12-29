@@ -36,3 +36,9 @@ The new Parent tab tracks the latest result and coverage for each lesson, answer
 ### Responsive layout and stable practice sessions
 
 The layout reflows at narrower viewport widths and on zoom/orientation changes, including wrapping navigation, responsive question choices and reports. Practice now shows separate fixed-denominator Question, Answered, Correct and Incorrect counters. Each filter combination saves its question order, selected answers, score and current position locally; only a deliberate new challenge restarts it. The current 112-question bank and all seven official-scope practice models are unchanged. Each in-scope lesson includes a concise bilingual command reference, integrated into its audio explanation. Optional Inkscape and GeoGebra definitions are clearly marked outside the Mega Quiz scope.
+
+### Illustrated printable reference and automatic lesson completion
+
+The bilingual commands-guide.html page (available from Home, Learn, lesson pages, and the Parent report) includes original worksheet block pictures, English and Arabic meanings, shape/angle and pattern examples. ICT_Grade3_Illustrated_Commands.pdf is a six-page A4 print edition: pages 1–5 cover the Mega Quiz; page 6 is explicitly optional. Both use the same reference content.
+
+The app records the unique in-scope exercises checked in practice. A lesson completes automatically once ALL its assigned questions have been checked, regardless of correctness; accuracy and errors remain separately tracked in the parent report. Partial filters and duplicate answers cannot falsely complete a lesson. Progress persists locally; existing historical completion badges remain, and available earlier practice answers are migrated. Exams, question bank and personal data storage are unchanged.
