@@ -131,6 +131,73 @@ html[data-language="en"] .local-student-label{text-align:center}
 @media print{body{background:white;color:#111;font-size:11pt}.topbar,footer,#toast,.parent-shell button,.parent-error-filters,dialog{display:none!important}main,#app{padding:0!important;margin:0!important;max-width:none!important}.parent-overview{background:white!important;color:#111;border:1px solid #bbb;padding:12px}.parent-student p,.parent-kpi small{color:#333}.parent-kpis{grid-template-columns:repeat(5,minmax(0,1fr))}.parent-section{padding:12px;box-shadow:none;margin:12px 0;border:1px solid #aaa}.parent-lessons{grid-template-columns:repeat(2,minmax(0,1fr))}.parent-lesson,.parent-error-detail,.history-row,.parent-trend-summary,.parent-plan{break-inside:avoid}.parent-trend-chart{-webkit-print-color-adjust:exact;print-color-adjust:exact}.parent-kpi,.parent-level,.parent-coverage-bar{-webkit-print-color-adjust:exact;print-color-adjust:exact}.parent-privacy{color:#333}.parent-error-detail summary{padding:8px}}
 
 </style>
+<style>
+/* Reflow with viewport, browser zoom and orientation instead of fixed pixel widths. */
+html,body{width:100%;min-width:0}
+body{overflow-wrap:break-word}
+img,canvas,video,svg{max-inline-size:100%}
+main,#app,.practice-shell,.parent-shell{width:100%;min-width:0}
+main{padding-inline:clamp(10px,2.5vw,24px)}
+.topbar{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr) minmax(0,auto);grid-template-areas:"brand nav profile";align-items:center;gap:10px 14px;padding:10px max(16px,calc((100vw - 1240px)/2));min-height:0}
+.brand{grid-area:brand;min-width:0;max-width:100%;gap:8px;white-space:normal}
+.brand-mark{flex:0 0 auto}.brand>div:last-child{min-width:0;overflow-wrap:anywhere}.brand strong{line-height:1.18}
+.tabs{grid-area:nav;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));width:100%;min-width:0;gap:3px;align-items:stretch;border:0;padding:0}
+.tabs button{padding:8px 5px;min-width:0;min-height:43px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:clamp(.73rem,1vw,.88rem);line-height:1.2;white-space:normal}
+.tabs button span{white-space:normal;max-width:100%;overflow-wrap:anywhere;text-align:center}
+.profile-bar{grid-area:profile;margin:0;display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:6px;min-width:0;max-width:100%}
+.profile-button{min-width:0;max-width:min(150px,100%);flex:0 1 auto}.profile-button img{flex-shrink:0}.profile-button span:last-child{min-width:0}
+.language-select-wrap{min-width:0;max-width:100%}.language-select-wrap select{min-width:0;max-width:106px}.stars{flex:0 0 auto;min-width:0;white-space:nowrap}
+.hero,.hero-screen,.lesson-header,.lab-shell,.lab-form,.metrics,.mini-info,.exam-rules,.score-breakdown,.answer-summary,.true-false-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hero{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);padding:clamp(20px,3vw,40px)}
+.hero-screen{grid-template-columns:minmax(0,1fr) minmax(0,.92fr)}.hero-visual{transform:none;min-width:0;max-width:100%}
+.metrics,.exam-rules,.score-breakdown{grid-template-columns:repeat(3,minmax(0,1fr))}
+.hero>* , .hero-screen>* , .lesson-header>* , .lesson-grid>* , .concept-grid>* , .lab-shell>* , .lab-form>* , .metrics>* , .exam-rules>* , .model-grid>* , .coverage-grid>* , .parent-kpis>* , .parent-lessons>* , .parent-trend-summary>* , .answer-summary>*{min-width:0;max-width:100%}
+.lesson-card,.concept,.metric,.exam-model,.coverage-card,.feature-tile,.lab-controls,.lab-stage,.parent-kpi,.parent-lesson,.parent-section,.parent-exam-details,.parent-overview,.study-actions,.tip-box,.progress-panel,.progress-area,.page-heading>div,.quiz-card,.center-box{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.hero-content h1{font-size:clamp(1.55rem,4.2vw,3.4rem);overflow-wrap:anywhere}
+.scratch-block{white-space:normal;overflow-wrap:anywhere;max-width:100%}
+.hero-script,.hero-code-inner,.lab-code,.wrap-code{min-width:0;max-width:100%}.lab-code .wrap-code{width:100%}
+.art-img,.q-picture{max-width:100%;min-width:0;object-fit:contain}.art-img img{max-width:100%;height:auto}
+button,input,select{max-width:100%;min-width:0}
+.actions>button,.quiz-bottom>button,.review-actions>button,.parent-error-filters>button,.audio-actions>button{white-space:normal;overflow-wrap:anywhere;max-width:100%}
+.page-heading,.section-head,.quiz-top,.progress-top,.study-actions,.coverage-head,.audio-top{flex-wrap:wrap;min-width:0}
+.page-heading>div{flex:1 1 220px}.page-heading h1{font-size:clamp(1.42rem,3.3vw,2rem)}
+.filter{flex:1 1 170px;min-width:0;max-width:100%}.filter select{min-width:0;max-width:100%;text-overflow:ellipsis}
+.answers,.answer,.word-bank,.match-panel,.match-term,.answer-copy,.feedback,.why-answer{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.word-bank{grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr))}
+.word-gap{min-width:min(65px,100%);max-width:100%;overflow-wrap:anywhere}
+.answer .letter{flex-shrink:0}.answer-copy{overflow-wrap:anywhere}
+.audio-top .speed-label{max-width:100%;white-space:normal;flex-wrap:wrap}
+.parent-trend-chart{min-width:0}.history-row>*{min-width:0;overflow-wrap:anywhere}
+.parent-error-filters label{flex:1 1 150px;min-width:0;max-width:100%}
+dialog{width:min(94vw,900px);max-width:calc(100% - 12px);max-height:90dvh;overflow:auto}
+#profileDialog{width:min(94vw,470px);max-width:calc(100% - 12px);overflow-wrap:anywhere}
+#profileDialog input[type=file]{min-width:0;max-width:100%;width:100%}
+.practice-counters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:13px}
+.practice-counters>div{background:#f2f8f6;border:1px solid #dcebe5;border-radius:12px;padding:10px;min-width:0;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+.practice-counters span{font-weight:700;color:var(--muted);font-size:.8rem;line-height:1.3}
+.practice-counters strong{font-variant-numeric:tabular-nums;color:var(--ink);font-size:clamp(.95rem,2vw,1.3rem)}
+.practice-counters .counter-current{background:#eae5fb;border-color:#d9cef5}.practice-counters .counter-correct{background:#e5f8ee;border-color:#bfe9d3}.practice-counters .counter-wrong{background:#fff4ec;border-color:#f0d4c1}
+.practice-session-tools{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:9px;margin:-7px 0 14px;color:var(--muted);font-size:.84rem}
+.practice-session-tools small{flex:1 1 220px}.practice-session-tools button{font-size:.85rem;padding:8px 12px}
+.command-reference{background:#fff;border:1px solid #dcebe4;border-radius:18px;padding:18px;margin:20px 0;min-width:0;max-width:100%;scroll-margin-top:18px}
+.command-reference h2{margin:0 0 5px;font-size:1.32rem}.command-reference>p{margin:0 0 10px;color:var(--muted);font-size:.92rem}
+.command-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.command-line{padding:12px;background:#f4faf8;border-inline-start:4px solid #63ae9b;border-radius:9px;min-width:0}
+.command-line h3{font-size:.94rem;line-height:1.35;margin:0 0 4px;overflow-wrap:anywhere;direction:ltr;text-align:left;color:#1d514d}
+.command-line p{font-size:.89rem;line-height:1.55;margin:0;overflow-wrap:anywhere}
+.command-line .bilingual-secondary{margin-top:5px}
+.optional-reference{border:1px solid #eadfc5;background:#fffaf0;border-radius:15px;padding:13px;margin:10px 0;min-width:0;max-width:100%}
+.optional-reference summary{cursor:pointer;line-height:1.4;font-weight:800;overflow-wrap:anywhere}
+.optional-reference .command-list{margin:12px 0}
+@media(max-width:1180px){.topbar{grid-template-columns:minmax(0,auto) minmax(0,1fr);grid-template-areas:"brand profile" "nav nav";gap:8px 12px}.tabs{border-top:1px solid #e4ede8;padding-top:5px}.tabs button{font-size:.83rem}}
+@media(max-width:850px){.hero,.lab-shell,.lesson-header{grid-template-columns:minmax(0,1fr)}.hero-visual{max-width:480px;width:100%;margin:auto}.hero-screen{grid-template-columns:minmax(0,1fr) minmax(0,.9fr)}.hero-drawing{display:grid}.hero-script{align-items:flex-start}.lesson-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.parent-section,.parent-overview{padding:15px}}
+@media(max-width:650px){.topbar{position:static;padding:9px 12px}.brand-mark{width:38px;height:38px}.brand strong{font-size:.9rem}.brand small{font-size:.69rem}.profile-bar{gap:5px}.profile-button{max-width:110px}.tabs button{font-size:.79rem;padding:6px 3px;min-height:45px}.metrics,.exam-rules,.score-breakdown{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-screen{grid-template-columns:minmax(0,1fr) minmax(0,.8fr)}.concept-grid,.mini-info,.command-list{grid-template-columns:minmax(0,1fr)}.practice-counters{grid-template-columns:repeat(2,minmax(0,1fr))}.parent-trend-chart{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end}.parent-error-filters label{flex:1 1 140px}.command-reference{padding:13px}.page-heading{margin-bottom:15px}}
+@media(max-width:460px){.topbar{grid-template-columns:minmax(0,1fr);grid-template-areas:"brand" "profile" "nav";gap:6px}.profile-bar{justify-content:flex-start;gap:7px}.brand{justify-content:flex-start}.profile-button{max-width:min(138px,45vw)}.tabs{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.tabs button{flex-direction:row;gap:4px;min-height:36px;padding:6px 4px}.hero-screen,.profile-home{grid-template-columns:minmax(0,1fr)}.hero-screen .hero-drawing{min-height:100px}.hero-visual{max-width:100%}.hero-script .scratch-block{font-size:.78rem}.lesson-grid,.metrics,.exam-rules,.score-breakdown,.coverage-grid,.model-grid,.lab-form,.answer-summary{grid-template-columns:minmax(0,1fr)}.question{font-size:1.18rem}.quiz-card,.center-box,.lab-controls,.lab-stage{padding:12px}.word-bank{grid-template-columns:minmax(0,1fr)}.true-false-grid .answer{padding:8px}.filter{flex:1 1 100%}.parent-section,.parent-overview{padding:12px}.parent-lesson-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.parent-trend-summary{grid-template-columns:minmax(0,1fr)}.parent-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.progress-panel{gap:9px}.profile-home .local-student-image{max-width:100%}.history-row{grid-template-columns:minmax(0,1.25fr) minmax(0,.55fr) minmax(0,.5fr) minmax(0,.65fr);gap:4px;padding:6px}.history-row button{padding:5px 3px}}
+@media(max-width:340px){.tabs button{font-size:.71rem}.practice-counters>div{padding:7px 5px}.parent-lesson-metrics,.parent-kpis,.parent-trend-chart{grid-template-columns:repeat(2,minmax(0,1fr))}.parent-lesson-header{flex-wrap:wrap}.parent-lesson-header>div{min-width:0}.audio-actions button{flex:1 1 90px}.true-false-grid{grid-template-columns:minmax(0,1fr)}.hero h1{font-size:1.6rem}}
+@media(max-height:550px){.topbar{position:static}}
+@media print{.topbar{display:none!important}.parent-trend-chart{display:flex}.parent-lessons{grid-template-columns:repeat(2,minmax(0,1fr))}.parent-kpis{grid-template-columns:repeat(5,minmax(0,1fr))}}
+
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -207,6 +274,84 @@ const lessons=[
 ['Move 10 steps','Blue Motion block.','بلوك الحركة الأزرق موجود في Motion.','move']
 ],tip:'اقرأ الأرقام: Repeat 4 + Move ثابت + Turn 90 = Square.'}
 ];
+// Concise, question-linked reference. Keep the original eight assessed lessons and their IDs.
+const commandNotes={
+ basics:[
+  ['Choose a Sprite','Adds a new character from the sprite library.','يضيف شخصية جديدة من مكتبة الشخصيات.'],
+  ['Choose a Backdrop','Changes the background scene of the Stage.','يختار صورة خلفية المسرح.'],
+  ['Costume','A sprite’s appearance; one sprite can have several costumes.','المظهر أو الزي الخاص بالشخصية، وقد يكون لها أكثر من مظهر.'],
+  ['Code / Costumes / Sounds','Code builds scripts; Costumes edits the sprite’s appearance; Sounds adds or edits audio.','تبويب الكود للبرمجة، والمظاهر لتغيير شكل الشخصية، والأصوات لإضافة الصوت أو تعديله.'],
+  ['Green flag / Stop','The green flag starts the project; the red Stop button ends running scripts.','العلم الأخضر يشغّل المشروع، وزر الإيقاف الأحمر يوقف الأكواد التي تعمل.'],
+  ['Sprite list / Duplicate','The sprite list shows project characters; Duplicate makes a separate copy of a selected sprite.','قائمة الشخصيات تعرض عناصر المشروع؛ Duplicate ينشئ نسخة مستقلة من الشخصية المحددة.']
+ ],
+ blocks:[
+  ['move (10) steps','Motion: moves the sprite forward by the given number of steps in its current direction.','من Motion: يحرك الشخصية للأمام بعدد الخطوات المحدد في اتجاهها الحالي.'],
+  ['turn clockwise / anticlockwise','Motion: turns right or left by the given angle; it does not move the sprite forward.','من Motion: يدير الشخصية يمينًا أو يسارًا بالزاوية المحددة، دون أن يحركها للأمام.'],
+  ['go to x: ( ) y: ( )','Motion: puts the sprite at a position on the Stage; x is horizontal and y is vertical.','ينقل الشخصية إلى مكان على المسرح؛ x أفقي وy رأسي.'],
+  ['point in direction (90)','Motion: sets the direction the sprite faces before it moves.','يحدد اتجاه الشخصية قبل الحركة.'],
+  ['if on edge, bounce','Motion: makes the sprite bounce back when it reaches the edge of the Stage.','يجعل الشخصية ترتد عند الوصول إلى حافة المسرح.'],
+  ['when green flag clicked','Events: starts its script when the green flag is pressed.','من Events: يبدأ تنفيذ الكود عند الضغط على العلم الأخضر.'],
+  ['when this sprite clicked / when key pressed','Events: starts its script when the sprite or chosen keyboard key is clicked or pressed.','يبدأ الكود عند النقر على الشخصية أو الضغط على المفتاح المحدد في لوحة المفاتيح.'],
+  ['repeat (n) / forever','Control: repeat runs the inside blocks n times; forever repeats until the project is stopped.','Repeat يكرّر الأوامر داخل الحلقة عددًا محددًا، وForever يكرّرها باستمرار حتى إيقاف المشروع.'],
+  ['wait (1) seconds','Control: pauses the script for the stated number of seconds, then continues.','يوقف تنفيذ الكود مؤقتًا لعدد الثواني المحدد ثم يكمل.'],
+  ['if / Selection','Control: runs the inside blocks only if a condition is true; selection is different from repetition.','ينفّذ الأوامر داخل الشرط إذا تحقق فقط؛ الاختيار الشرطي مختلف عن التكرار.'],
+  ['next costume','Looks: changes to the sprite’s next appearance (such as a different colour or wing position).','من Looks: ينتقل للمظهر التالي للشخصية مثل لون مختلف أو وضع جناح مختلف.']
+ ],
+ pen:[
+  ['Extensions → Pen','Select Extensions, then Pen, to add green drawing blocks.','افتح Extensions ثم اختر Pen لإضافة بلوكات الرسم الخضراء.'],
+  ['set pen color to (color)','Chooses a specific pen colour.','يضبط لون القلم إلى لون محدد.'],
+  ['set pen (color) to (value)','Sets the selected pen property to an exact value.','يضبط خاصية القلم المختارة على قيمة محددة.'],
+  ['change pen (color) by (10)','Changes the current property by the given amount, rather than setting an absolute value.','يغيّر القيمة الحالية للخاصية بالمقدار المحدد، ولا يستبدلها بقيمة ثابتة.'],
+  ['set pen size to (5) / change pen size by (3)','Set sets an exact thickness; change increases or decreases the current thickness.','Set يضبط السمك على قيمة محددة؛ Change يزيد أو يقلّل السمك الحالي بمقدار معين.'],
+  ['Butterfly — read the start','Green flag, go to x: −190 y: −4, erase all, set pen size to 5, pen down; then repeat 10 times.','العلم الأخضر، انتقل إلى x = −190 وy = −4، امسح الرسم، اضبط السمك 5، أنزل القلم ثم كرّر 10 مرات.'],
+  ['if on edge, bounce','In the beach-ball example it makes the moving ball bounce instead of going past the edge.','في مثال كرة الشاطئ يجعل الكرة ترتد بدلًا من تجاوز الحافة.']
+ ],
+ messages:[
+  ['create clone of myself','Control: creates a copy of the sprite while the project is running.','ينشئ نسخة من الشخصية أثناء تشغيل المشروع.'],
+  ['when I start as a clone','Control: begins the code that belongs to a newly created clone.','يبدأ الكود الخاص بالنسخة الجديدة لحظة إنشائها.'],
+  ['delete this clone','Control: removes the current clone, not the original sprite.','يحذف النسخة الحالية وليس الشخصية الأصلية.'],
+  ['next costume','Looks: switches to the next costume, so the donut changes colour or the bat flaps its wings.','يغيّر المظهر التالي؛ لذلك تتغيّر ألوان الدونات أو حركة جناح الخفاش.'],
+  ['broadcast / broadcast and wait','Both send a message; broadcast continues immediately, while broadcast and wait pauses until receiver scripts finish.','البلوكان يرسلان رسالة؛ Broadcast يكمل مباشرة، أما Broadcast and wait فينتظر انتهاء الأكواد المستقبلة.'],
+  ['when I receive (Fly)','Events: starts the receiving sprite’s script only when that message is broadcast.','يبدأ كود الشخصية المستقبلة عند إرسال الرسالة المطابقة، مثل Fly.'],
+  ['when this sprite clicked','Events: in the cat-and-bat task, clicking the cat sends the Fly message.','في مثال القطة والخفاش، النقر على القطة يرسل رسالة Fly.'],
+  ['Duplicate vs. Clone','Duplicate creates another editable sprite in the sprite list; a clone is a copy created during the running project.','Duplicate يضيف شخصية مستقلة إلى القائمة؛ Clone ينشئ نسخة أثناء تشغيل الكود.']
+ ],
+ shapes:[
+  ['Circle vs polygon','A circle has no straight sides. The example approximates it with 24 tiny moves of 5 steps and turns of 15°.','الدائرة ليس لها أضلاع مستقيمة؛ المثال يقربها بـ 24 خطوة صغيرة مقدارها 5 ودوران 15 درجة.'],
+  ['Turning angle vs direction','Turn is the amount of rotation after moving; direction is the starting facing direction. For regular polygons use 360° ÷ the number of sides.','Turn مقدار دوران الشخصية بعد الحركة؛ Direction اتجاه البداية. في المضلعات المنتظمة نقسم 360 على عدد الأضلاع.'],
+  ['Pentagon / Heptagon','The sheet’s p.21 task is a pentagon (5 sides, 72°), despite the mistaken word in its hint. For heptagon use 7 sides; the sheet gives 52° (exact ≈51.43°).','مهمة ص21 خماسي الأضلاع: 5 أضلاع و72 درجة رغم خطأ الاسم في التلميح. السباعي 7 أضلاع، والمذكرة تذكر 52 درجة والقيمة الدقيقة نحو 51.43.']
+ ],
+ directions:[
+  ['Direction (0, 90, 180, −90)','Set the starting direction: up, right, down, left. A turn changes the direction by an angle.','حدد اتجاه البداية: أعلى، يمين، أسفل، يسار. Turn يغيّر الاتجاه بمقدار زاوية.'],
+  ['Clockwise / anticlockwise turn','Clockwise turns to the right, anticlockwise turns to the left (relative to where the sprite faces).','الدوران مع عقارب الساعة لليمين، وعكسها لليسار بالنسبة لاتجاه الشخصية.']
+ ],
+ patterns:[
+  ['Wait (1) seconds','In the inner repeat, pauses after each side so you can watch the drawing.','داخل التكرار الداخلي ينتظر ثانية بعد رسم كل ضلع لتتمكن من رؤية الرسم.'],
+  ['Outer turn (45°)','After one whole octagon, turns the sprite 45 degrees so the next repeated shape faces a new direction.','بعد اكتمال المثمن يدير الشخصية 45 درجة لتبدأ رسم المثمن التالي في اتجاه جديد.']
+ ],
+ code:[
+  ['when green flag clicked','Starts the entire script when the green flag is clicked.','يبدأ الكود عند النقر على العلم الأخضر.'],
+  ['erase all','Clears previous pen marks; it does not remove the sprite.','يمسح آثار القلم السابقة، ولا يحذف الشخصية.'],
+  ['move (100) steps then turn left (90°)','Moves 100 steps forward, then rotates 90 degrees anticlockwise; the order matters.','يتحرك 100 خطوة إلى الأمام ثم يدور 90 درجة لليسار عكس عقارب الساعة؛ الترتيب مهم.'],
+  ['Sequence / Repetition / Selection','Sequence is a fixed order; repetition loops actions; selection uses a condition (if).','Sequence ترتيب الأوامر، Repetition تكرار الأوامر، Selection اختيار بناءً على شرط.'],
+  ['repeat 3 + move + turn 120°','Draws an equilateral triangle (three equal sides); repeat 4 and turn 90° draws a square.','يرسم مثلثًا متساوي الأضلاع عند 3 تكرارات ودوران 120؛ 4 تكرارات ودوران 90 ترسم مربعًا.']
+ ]
+};
+const optionalNotes={
+ inkscape:[
+  ['Inkscape / Canvas','Inkscape is a free vector graphics editor. The Canvas is the area where you draw objects.','إنكسكيب محرر رسوم متجهة مجاني. Canvas هي مساحة الرسم التي تحتوي على العناصر.'],
+  ['Color Palette / Toolbox / Ruler / Menu Bar','The Color Palette applies colours; Toolbox creates or edits shapes; Ruler measures; Menu Bar contains commands such as File and Edit.','لوحة الألوان تطبّق اللون، وصندوق الأدوات للرسم والتعديل، والمسطرة للقياس، وشريط القوائم يحتوي أوامر File وEdit.'],
+  ['Fill / Stroke','Fill is the inside colour of an object; Stroke is the outline.','Fill لون داخل الشكل، وStroke هو الحد الخارجي.'],
+  ['Layers','Transparent stacked pages; edit one layer without affecting the others.','طبقات مثل أوراق شفافة فوق بعضها؛ يمكن تعديل طبقة دون التأثير على باقي الطبقات.'],
+  ['Clone / Tiled clones / Duplicate','A clone is linked to the original and follows its changes. Tiled clones repeat linked copies in an arrangement. Duplicate makes an independent copy.','Clone نسخة مرتبطة بالأصل وتتأثر بتغيراته، وTiled clones نسخ مرتبطة في ترتيب متكرر، وDuplicate نسخة مستقلة.'],
+  ['File → Document Properties','Changes the document/page size and other document settings.','يغير حجم الصفحة وإعدادات المستند.'],
+  ['File → Export','Exports the drawing as an image such as PNG. Save keeps the editable drawing project.','يصدّر الرسم كصورة مثل PNG، بينما Save يحفظ المشروع القابل للتعديل.']
+ ],
+ geogebra:[
+  ['GeoGebra','A dynamic mathematics application combining geometry and graphing in a single program; used for exploring shapes, points and graphs.','برنامج رياضيات تفاعلي يجمع الهندسة والرسوم البيانية ويساعد في استكشاف الأشكال والنقاط والرسوم.']
+ ]
+};
+
 const questions=[];
 const add=(topic,type,q,opts,answer,hint,exp,src='Extra',pic=null)=>questions.push({id:'q'+(questions.length+1),topic,type,q,opts,answer,hint,exp,src,pic});
 const m=(t,q,o,a,h,e,s='Extra',p=null)=>add(t,'MCQ',q,o,a,h,e,s,p);
@@ -700,7 +845,7 @@ function applyLanguage(){
  document.querySelectorAll('.tabs [data-view]').forEach(b=>b.querySelector('span').textContent=tr(...labels[b.dataset.view]));
  document.querySelector('.tabs').setAttribute('aria-label',tr('أقسام الموقع','Site sections'));
  document.querySelector('footer span:last-child').textContent=tr('مراجعة خاصة بـ Block 3 · Weeks 1 & 2 · الصفحات المطبوعة 1–22','Block 3 revision · Weeks 1 & 2 · Printed pages 1–22');
- document.querySelector('.stars').title=tr('عدد الأسئلة التي أجبت عنها بشكل صحيح','Number of questions answered correctly');
+ document.querySelector('.stars').title=tr('إجمالي الأسئلة الفريدة المجاب عنها صحيحًا عبر جميع التدريبات والاختبارات؛ ليس درجة الجلسة الحالية','Total distinct questions ever answered correctly across practice and exams; not the current session score');
  document.querySelector('#closeDialog').setAttribute('aria-label',tr('إغلاق','Close'));
  document.querySelector('#profileClose').setAttribute('aria-label',tr('إغلاق','Close'));
  document.querySelector('#profileBtn').setAttribute('aria-label',tr('تخصيص اسم المتعلّم وصورته','Personalize learner name and photo'));
@@ -768,7 +913,7 @@ const SpeechTutor=(()=>{
    segments.push({text:ar?'خذ وقتك يا بطل، واختر إجابتك.':'Take your time, ICT explorer. Choose your answer!',lang});
    return segments;
  }
- function lessonSegments(id,lang){return splitSpeech(lessonNarration[id]?.[lang]||'',lang)}
+ function lessonSegments(id,lang){const notes=(commandNotes[id]||[]).map(n=>n[0]+'. '+n[lang==='ar'?2:1]).join(' ');return splitSpeech((lessonNarration[id]?.[lang]||'')+' '+notes,lang)}
  function getSegments(panel,lang){
    if(lang==='mix')return [...getSegments(panel,'en'),...getSegments(panel,'ar')];
    const id=panel.dataset.audioId;
@@ -900,7 +1045,7 @@ function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show'
 function setView(v){
  if(view==='lab'&&v!=='lab'){labRunToken++;cancelAnimationFrame(labAnimation)}
  view=v;document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('active',b.dataset.view===v));
- if(v==='home'){renderHome()}else if(v==='learn'){currentLesson=null;renderLearn()}else if(v==='practice'){if(!practiceList.length) resetPractice();renderPractice()}else if(v==='exam'){renderExam()}else if(v==='lab'){renderLab()}else if(v==='parent'){renderParent()}
+ if(v==='home'){renderHome()}else if(v==='learn'){currentLesson=null;renderLearn()}else if(v==='practice'){if(!practiceInitialized||activePracticeKey!==currentPracticeKey()) resetPractice();renderPractice()}else if(v==='exam'){renderExam()}else if(v==='lab'){renderLab()}else if(v==='parent'){renderParent()}
  window.scrollTo({top:0,behavior:'instant'});
 }
 function heading(title,sub,extra=''){return '<div class="page-heading"><div><h1>'+title+'</h1><p>'+sub+'</p></div>'+extra+'</div>'}
@@ -910,10 +1055,14 @@ function renderHome(){SpeechTutor.stop();app.innerHTML='<section class="hero"><d
  '<section class="metrics"><div class="metric"><div class="ico">📖</div><div><strong>Weeks 1 &amp; 2</strong><span>حتى صفحة 22</span></div></div><div class="metric"><div class="ico">⏱️</div><div><strong>30 دقيقة</strong><span>الوقت الأقصى</span></div></div><div class="metric"><div class="ico">🏆</div><div><strong>15 درجة</strong><span>اختبار نظري فقط</span></div></div></section>'+
  progressPanel()+coveragePanel()+'<div class="section-head"><div><h2>خريطة المغامرة</h2><p>اختر درسًا قصيرًا، شاهد الصور، واستمع إلى الشرح ثم حل الأسئلة.</p></div></div><span class="week-label">Week 1 · Scratch</span>'+lessonCards(1)+'<span class="week-label" style="margin-top:24px">Week 2 · Drawing Shapes</span>'+lessonCards(2)+
  '<div class="mini-info"><div class="feature-tile"><span class="tile-icon">🎨</span><div><h3>مختبر الرسم</h3><p>غيّر الشكل والاتجاه واللون وشاهد كيف يعمل الكود.</p>'+choose('lab','جرّب بنفسك')+'</div></div><div class="feature-tile"><span class="tile-icon">🧠</span><div><h3>بنك الأسئلة</h3><p>'+questions.length+' سؤالًا من المرفقات والمفاهيم المقررة مع تلميحات وتصحيح.</p>'+choose('practice','تدرّب الآن')+'</div></div></div><div class="tip-box"><span class="tip-icon">💡</span><div><strong>نصيحة قبل الاختبار</strong><p>افهم معنى البلوكات واقرأ الأرقام والصور. قد يتغيّر شكل السؤال، لكن الفكرة تبقى نفسها. لا توجد امتحانات عملية منفصلة، ولا تدخل موضوعات Inkscape أو GeoGebra ضمن النطاق المحدد.</p></div></div>';Profile.decorateHome();}
-function renderLearn(){SpeechTutor.stop();app.innerHTML=heading('📚 اختر درسًا','درس قصير وصور أصلية من المذكرة، ثم تدريب ممتع.')+progressPanel()+'<span class="week-label">Week 1 · Scratch</span>'+lessonCards(1)+'<span class="week-label" style="margin-top:24px">Week 2 · Drawing Shapes</span>'+lessonCards(2);}
+function noteLines(rows){return '<div class="command-list">'+rows.map(c=>'<article class="command-line"><h3>'+esc(c[0])+'</h3><p>'+content(c[2],c[1])+'</p></article>').join('')+'</div>'}
+function commandReference(id){const rows=commandNotes[id];return rows?.length?'<section class="command-reference"><h2>'+tr('📘 مرجع الأوامر والمصطلحات','📘 Commands and vocabulary reference')+'</h2><p>'+tr('شرح مختصر للأوامر الظاهرة في الأسئلة والأمثلة. اقرأ اسم البلوك بالإنجليزية ثم معناه.','Quick meanings of the blocks found in the questions and examples. Read each English block name, then its meaning.')+'</p>'+noteLines(rows)+'</section>':''}
+function optionalReference(){return '<section class="command-reference"><h2>'+tr('مراجعة إثرائية اختيارية','Optional enrichment')+'</h2><p>'+tr('Inkscape وGeoGebra: ليست ضمن Mega Quiz الحالي ولا تحتسب ضمن الدروس الثمانية. أضيفت لتعريف المصطلحات الواردة في الأسئلة الاختيارية.','Inkscape and GeoGebra are outside the current Mega Quiz and do not count toward the eight assessed lessons. These notes explain the optional questions.')+'</p>'+Object.entries(optionalNotes).map(([id,rows])=>'<details class="optional-reference" id="optional-'+id+'"><summary>'+esc(id==='inkscape'?'Inkscape':'GeoGebra')+' — '+tr('خارج النطاق','Outside exam scope')+'</summary>'+noteLines(rows)+'<button class="soft" data-optional-practice="'+id+'">'+tr('تدرّب على الأسئلة الاختيارية','Practice optional questions')+'</button></details>').join('')+'</section>'}
+function openOptional(id){setView('learn');const details=$('#optional-'+id);if(details){details.open=true;details.scrollIntoView({behavior:'smooth',block:'center'})}}
+function renderLearn(){SpeechTutor.stop();app.innerHTML=heading('📚 اختر درسًا','درس قصير وصور أصلية من المذكرة، ثم تدريب ممتع.')+progressPanel()+'<span class="week-label">Week 1 · Scratch</span>'+lessonCards(1)+'<span class="week-label" style="margin-top:24px">Week 2 · Drawing Shapes</span>'+lessonCards(2)+optionalReference();}
 function pageNums(str){let out=[];str.split(',').forEach(s=>{let a=s.trim().split('–').map(Number);if(a.length===2)for(let n=a[0];n<=a[1];n++)out.push(n);else out.push(a[0])});return [...new Set(out)]}
 function openLesson(id){SpeechTutor.stop();const l=lessons.find(x=>x.id===id);if(!l)return;view='learn';currentLesson=id;document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('active',b.dataset.view==='learn'));app.innerHTML=heading('📚 اتعلّم','Week '+l.week+' · صفحات '+l.pages,choose('learn','كل الدروس','white-btn'))+
- '<section class="lesson-header"><div><span class="tag">Week '+l.week+'</span><h1>'+l.icon+' '+esc(locale==='en'?l.title:l.ar)+'</h1>'+(locale==='mix'?'<h2 class="intro">'+esc(l.title)+'</h2>':'')+'<p class="intro lesson-description">'+content(l.explain,l.intro)+'</p></div>'+figure(l.pic,l.title)+'</section>'+SpeechTutor.toolbar('lesson',l.id)+'<div class="section-head"><h2>أفكار مهمة</h2></div><div class="concept-grid">'+l.cards.map(c=>'<article class="concept"><h3>'+esc(c[0])+'</h3><p>'+content(c[2],c[1])+'</p>'+(c[3]?figure(c[3],c[0]):'')+'</article>').join('')+'</div><div class="tip-box"><span class="tip-icon">💡</span><div><strong>تلميح البطل</strong><p>'+content(l.tip,englishTips[lessons.indexOf(l)])+'</p></div></div><h3>من المذكرة الأصلية</h3><div class="page-gallery">'+pageNums(l.pages).map(n=>'<button data-image="page-'+String(n).padStart(2,'0')+'" data-caption="الصفحة المطبوعة '+n+'">صفحة '+n+'</button>').join('')+'</div><div class="study-actions"><div><strong>جاهز للتحدي؟</strong><p>علّم الدرس كمكتمل ثم تدرّب على أسئلته.</p></div><div class="actions">'+choose('complete',saved.learned.includes(id)?'✓ أكملت الدرس':'أكملت الدرس ⭐','soft')+choose('lesson-practice','تدرّب على الدرس','secondary')+(['shapes','directions','patterns','code'].includes(id)?choose('lab','مختبر الرسم','white-btn'):'')+'</div></div>';window.scrollTo({top:0,behavior:'instant'});}
+ '<section class="lesson-header"><div><span class="tag">Week '+l.week+'</span><h1>'+l.icon+' '+esc(locale==='en'?l.title:l.ar)+'</h1>'+(locale==='mix'?'<h2 class="intro">'+esc(l.title)+'</h2>':'')+'<p class="intro lesson-description">'+content(l.explain,l.intro)+'</p></div>'+figure(l.pic,l.title)+'</section>'+SpeechTutor.toolbar('lesson',l.id)+'<div class="section-head"><h2>أفكار مهمة</h2></div><div class="concept-grid">'+l.cards.map(c=>'<article class="concept"><h3>'+esc(c[0])+'</h3><p>'+content(c[2],c[1])+'</p>'+(c[3]?figure(c[3],c[0]):'')+'</article>').join('')+'</div>'+commandReference(l.id)+'<div class="tip-box"><span class="tip-icon">💡</span><div><strong>تلميح البطل</strong><p>'+content(l.tip,englishTips[lessons.indexOf(l)])+'</p></div></div><h3>من المذكرة الأصلية</h3><div class="page-gallery">'+pageNums(l.pages).map(n=>'<button data-image="page-'+String(n).padStart(2,'0')+'" data-caption="الصفحة المطبوعة '+n+'">صفحة '+n+'</button>').join('')+'</div><div class="study-actions"><div><strong>جاهز للتحدي؟</strong><p>علّم الدرس كمكتمل ثم تدرّب على أسئلته.</p></div><div class="actions">'+choose('complete',saved.learned.includes(id)?'✓ أكملت الدرس':'أكملت الدرس ⭐','soft')+choose('lesson-practice','تدرّب على الدرس','secondary')+(['shapes','directions','patterns','code'].includes(id)?choose('lab','مختبر الرسم','white-btn'):'')+'</div></div>';window.scrollTo({top:0,behavior:'instant'});}
 function record(q,correct,choice,context){
  const outcome=choice===null?'unanswered':correct?'correct':'incorrect',now=Date.now();
  const stat=saved.questionStats[q.id]||{correct:0,incorrect:0,unanswered:0};
@@ -957,6 +1106,8 @@ document.addEventListener('change',e=>{const id=e.target.id;if(['topicFilter','t
 document.addEventListener('click',e=>{
  const v=e.target.closest('[data-view]');if(v){setView(v.dataset.view);return}
  const lesson=e.target.closest('[data-lesson]');if(lesson){openLesson(lesson.dataset.lesson);return}
+ const optional=e.target.closest('[data-optional-topic]');if(optional){openOptional(optional.dataset.optionalTopic);return}
+ const optionalPractice=e.target.closest('[data-optional-practice]');if(optionalPractice){practiceTopic=optionalPractice.dataset.optionalPractice;practiceType='all';practiceSource='outside';resetPractice();setView('practice');return}
  const im=e.target.closest('[data-image]');if(im){imageDialog(im.dataset.image,im.dataset.caption);return}
  const op=e.target.closest('[data-option]');if(op){let i=Number(op.dataset.option);if(view==='practice')selectPractice(i);else if(view==='exam'&&exam){exam.items[exam.index].sel=exam.items[exam.index].opts[i];renderExam()}return}
  const ix=e.target.closest('[data-exam-index]');if(ix&&exam){exam.index=Number(ix.dataset.examIndex);renderExam();return}
@@ -967,10 +1118,10 @@ document.addEventListener('click',e=>{
  if(a==='complete'&&currentLesson){if(!saved.learned.includes(currentLesson)){saved.learned.push(currentLesson);save();toast(tr('رائع! أكملت درسًا جديدًا 🎉','Great! New lesson completed 🎉'));b.textContent=tr('✓ أكملت الدرس','✓ Lesson completed')}else toast(tr('أكملت هذا الدرس بالفعل.','You already completed this lesson.'))}
  if(a==='lesson-practice'){practiceTopic=currentLesson;practiceType='all';practiceSource='all';resetPractice();setView('practice')}
  if(a==='hint'){hinted=true;renderPractice()}
- if(a==='check'&&!checked&&selected!==null){checked=true;const q=practiceList[pIndex],ok=selected===q.answer;pAnswered++;if(ok)pScore++;record(q,ok,selected,'practice');renderPractice()}
- if(a==='next-practice'){pIndex++;selected=null;checked=false;hinted=false;currentOptions=practiceList[pIndex]?answerOptions(practiceList[pIndex],true):[];renderPractice()}
- if(a==='redo'){resetPractice();renderPractice()}
- if(a==='mistakes'||a==='clear-filters'){practiceTopic='all';practiceType='all';practiceSource=a==='mistakes'?'mistakes':'all';resetPractice();setView('practice')}
+ if(a==='check'&&view==='practice'&&!checked&&selected!==null){const q=practiceList[pIndex];if(!q||Object.hasOwn(pAnswers,q.id))return;checked=true;pAnswers[q.id]=selected;syncPracticeScore();record(q,selected===q.answer,selected,'practice');persistPractice();renderPractice()}
+ if(a==='next-practice'&&checked&&pIndex<practiceList.length){pIndex++;selected=null;checked=false;hinted=false;currentOptions=practiceList[pIndex]?answerOptions(practiceList[pIndex],true):[];renderPractice()}
+ if(a==='redo'||a==='practice-reset'){resetPracticeConfirm()}
+ if(a==='mistakes'||a==='clear-filters'){practiceTopic='all';practiceType='all';practiceSource=a==='mistakes'?'mistakes':'all';resetPractice(a==='mistakes');setView('practice')}
  if(a==='begin-exam')beginExam();
  if(a==='new-exam'){examResult=null;renderExam()}
  if(a==='prev-exam'&&exam){exam.index=Math.max(0,exam.index-1);renderExam()}
@@ -1015,12 +1166,68 @@ function coveragePanel(){return '<section class="coverage-panel"><div class="cov
 ['lesson','30',tr('تدريب على الدروس','Lesson-based practice')],
 ['outside','9',tr('خارج نطاق الاختبار','Outside exam scope')]
 ].map(([source,n,label])=>'<button class="coverage-card '+(source==='outside'?'outside':'')+'" data-source="'+source+'"><strong>'+n+'</strong><span>'+label+'</span><small>'+tr('ابدأ التدريب ›','Practice ›')+'</small></button>').join('')+'</div><p class="small-text">'+tr('103 سؤالًا للمقرر + 9 اختيارية لـ Inkscape وGeoGebra؛ لا تدخل الأخيرة في نماذج Mega Quiz.','103 exam-scope questions plus 9 optional Inkscape/GeoGebra questions; the optional questions never enter the Mega Quiz models.')+'</p><div class="actions">'+choose('exam',tr('🏆 7 نماذج + عشوائي','🏆 7 models + random'),'secondary')+choose('all-questions',tr('جميع الأسئلة','All questions'),'white-btn')+choose('parent',tr('📊 تقرير ولي الأمر','📊 Parent report'),'white-btn')+'</div></section>'}
-function resetPractice(){practiceList=shuffle(questions.filter(q=>eligibleSource(q)&&(practiceTopic==='all'||practiceTopic===q.topic)&&(practiceType==='all'||practiceType===q.type)));pIndex=0;selected=null;checked=false;hinted=false;pScore=0;pAnswered=0;currentOptions=practiceList.length?answerOptions(practiceList[0],true):[];}
+// Keep each practice session stable across navigation, filters, language, resize and refresh.
+const practiceStorageKey='ict-practice-sessions-v2';
+let practiceBook={last:null,sessions:{}},practiceInitialized=false,activePracticeKey='',pAnswers={};
+try{const old=JSON.parse(localStorage.getItem(practiceStorageKey));if(old?.sessions&&typeof old.sessions==='object')practiceBook=old}catch{}
+const currentPracticeKey=()=>JSON.stringify([practiceTopic,practiceType,practiceSource,
+ practiceSource==='parent-review'?[...parentReviewIds].sort():practiceSource==='exam-errors'?[...examMistakes].sort():null]);
+const practicePool=()=>questions.filter(q=>eligibleSource(q)&&(practiceTopic==='all'||practiceTopic===q.topic)&&(practiceType==='all'||practiceType===q.type));
+function syncPracticeScore(){
+ const answered=practiceList.filter(q=>Object.hasOwn(pAnswers,q.id));
+ pAnswered=answered.length;pScore=answered.filter(q=>pAnswers[q.id]===q.answer).length;
+}
+function persistPractice(){
+ if(!practiceInitialized)return;
+ practiceBook.sessions[activePracticeKey]={ids:practiceList.map(q=>q.id),index:pIndex,selected,checked,hinted,options:[...currentOptions],answers:{...pAnswers},at:Date.now()};
+ practiceBook.last={topic:practiceTopic,type:practiceType,source:practiceSource,parentIds:[...parentReviewIds]};
+ // Limit saved session combinations without touching the student's permanent progress or exams.
+ const keys=Object.keys(practiceBook.sessions).sort((a,b)=>(practiceBook.sessions[b].at||0)-(practiceBook.sessions[a].at||0));
+ keys.slice(80).forEach(k=>delete practiceBook.sessions[k]);
+ try{localStorage.setItem(practiceStorageKey,JSON.stringify(practiceBook))}catch(e){}
+}
+function resetPractice(fresh=false){
+ const key=currentPracticeKey(),previous=fresh?null:practiceBook.sessions[key];
+ const bank=new Map(questions.map(q=>[q.id,q]));
+ const valid=previous&&Array.isArray(previous.ids)&&new Set(previous.ids).size===previous.ids.length&&previous.ids.every(id=>bank.has(id))&&Number.isInteger(previous.index)&&previous.index>=0&&previous.index<=previous.ids.length&&previous.answers&&typeof previous.answers==='object';
+ activePracticeKey=key;practiceInitialized=true;
+ if(valid){
+  practiceList=previous.ids.map(id=>bank.get(id));pIndex=previous.index;pAnswers={};
+  practiceList.forEach(q=>{const choice=previous.answers[q.id];if(typeof choice==='string')pAnswers[q.id]=choice});
+  const q=practiceList[pIndex];
+  currentOptions=q&&Array.isArray(previous.options)&&previous.options.includes(q.answer)?[...previous.options]:q?answerOptions(q,true):[];
+  checked=!!(q&&Object.hasOwn(pAnswers,q.id));selected=checked?pAnswers[q.id]:currentOptions.includes(previous.selected)?previous.selected:null;hinted=!!previous.hinted;
+ }else{
+  // A new challenge selects the current filter once; its order and total never change mid-session.
+  practiceList=shuffle(practicePool());pIndex=0;selected=null;checked=false;hinted=false;pAnswers={};
+  currentOptions=practiceList.length?answerOptions(practiceList[0],true):[];
+ }
+ syncPracticeScore();persistPractice();
+}
+function restorePracticePreferences(){
+ const last=practiceBook.last;if(!last)return;
+ practiceTopic=topics.some(t=>t[0]===last.topic)?last.topic:'all';
+ practiceType=Object.hasOwn(TYPE_LABEL,last.type)?last.type:'all';
+ if(Array.isArray(last.parentIds))parentReviewIds=last.parentIds.filter(id=>questions.some(q=>q.id===id));
+ const available=sourceOptions().some(row=>row[0]===last.source);practiceSource=available?last.source:'all';
+}
+function practiceCounters(){
+ const total=practiceList.length;
+ const number=(n,d)=>'<bdi dir="ltr">'+n+' / '+d+'</bdi>';
+ return '<div class="practice-counters" aria-live="polite"><div class="counter-current"><span>'+tr('رقم السؤال','Question')+'</span><strong>'+number(Math.min(pIndex+1,total),total)+'</strong></div><div><span>'+tr('تمت الإجابة','Answered')+'</span><strong>'+number(pAnswered,total)+'</strong></div><div class="counter-correct"><span>'+tr('صحيح','Correct')+'</span><strong>'+number(pScore,total)+'</strong></div><div class="counter-wrong"><span>'+tr('خطأ','Incorrect')+'</span><strong>'+number(pAnswered-pScore,total)+'</strong></div></div>';
+}
+function resetPracticeConfirm(){
+ if(pAnswered||selected!==null){
+  if(!confirm(tr('بدء تحدٍ جديد لهذه المجموعة؟ تُصفَّر نتيجة هذه الجلسة فقط؛ سجل ولي الأمر والنجوم سيبقيان محفوظين.','Start a new challenge for this group? This session score will reset; the parent report and earned stars will remain.')))return;
+ }
+ resetPractice(true);renderPractice();
+}
+
 function answerSummary(q,sel){
  return '<div class="answer-summary"><div class="answer-summary-item '+(sel===q.answer?'success':'mistake')+'"><small>'+tr('إجابتك','Your answer')+'</small><strong>'+(sel===null?esc(tr('لم تجب','Not answered')):content(arOption(sel),sel))+'</strong></div><div class="answer-summary-item success"><small>'+tr('الإجابة الصحيحة','Correct answer')+'</small><strong>'+content(arOption(q.answer),q.answer)+'</strong></div></div>';
 }
 function whyExplanation(q){return '<div class="why-answer"><strong>'+tr('💡 لماذا هذه الإجابة؟','💡 Why is this correct?')+'</strong><p>'+content(q.exp,englishQA[qIndex(q)][1])+'</p></div>';}
-function reviewLessonBtn(q){return q.group==='outside'?'<span class="source-badge">'+tr('مراجعة اختيارية خارج النطاق','Optional revision · outside scope')+'</span>':'<button class="white-btn" data-lesson="'+q.topic+'">'+tr('📚 راجع الدرس','📚 Review lesson')+'</button>';}
+function reviewLessonBtn(q){return q.group==='outside'?'<button class="white-btn" data-optional-topic="'+q.topic+'">'+tr('📘 اشرح المصطلح (اختياري)','📘 Explain term (optional)')+'</button>':'<button class="white-btn" data-lesson="'+q.topic+'">'+tr('📚 راجع الدرس','📚 Review lesson')+'</button>';}
 function matchPanel(q,sel,reveal){
  const term=q.q.replace(/^Match:\s*/,'');
  return '<div class="match-panel"><div class="match-term" data-match-card '+(!reveal?'draggable="true" tabindex="0" role="button"':'')+' aria-label="'+tr('مصطلح للتوصيل','Term to match')+'"><span>🧩</span><strong>'+content(arOption(term),term)+'</strong><small>'+tr('المصطلح','Term')+'</small></div><div class="match-link '+(sel?'linked':'')+'" aria-hidden="true">'+(sel?'🔗':'⇣')+'</div><p>'+tr(sel?'تم التوصيل! يمكنك تغيير اختيارك قبل التحقق.':'اسحب البطاقة إلى التعريف أو اضغط على التعريف الصحيح.',sel?'Connected! You may change your choice before checking.':'Drag the card to a definition or tap the correct definition.')+'</p></div>';
@@ -1045,13 +1252,13 @@ function questionHtml(q,opts,sel,reveal){
  return '<div class="quiz-top"><span class="type">'+esc(displayType(q.type))+'</span>'+(q.group==='outside'?'<span class="source-badge">'+tr('خارج نطاق Mega Quiz','Outside Mega Quiz scope')+'</span>':'')+'</div><h2 class="question">'+body+'</h2>'+(reveal?'':SpeechTutor.toolbar('question',q.id))+(q.pic?img(q.pic,tr('صورة السؤال','Question diagram'),'q-picture'):'')+(q.type==='Matching'?matchPanel(q,sel,reveal):'')+optsHtml(q,opts,sel,reveal);
 }
 function practiceSummary(){
- return '<section class="center-box exam-intro"><div class="medal">🎉</div><h1>'+tr('أكملت التحدي!','Challenge complete!')+'</h1><div class="result-score">'+pScore+' / '+pAnswered+'</div><p>'+tr('رائع! راجع أخطاءك لتصبح أقوى.','Great! Review mistakes to grow stronger.')+'</p>'+bar(pScore,pAnswered)+'<div class="actions" style="justify-content:center">'+choose('redo',tr('تحدٍّ جديد','New challenge'),'secondary')+choose('mistakes',tr('راجع أخطائي','Review my mistakes'))+'</div></section>';
+ return '<section class="center-box exam-intro"><div class="medal">🎉</div><h1>'+tr('أكملت التحدي!','Challenge complete!')+'</h1><div class="result-score"><bdi dir="ltr">'+pScore+' / '+practiceList.length+'</bdi></div>'+practiceCounters()+'<p>'+tr('رائع! راجع أخطاءك لتصبح أقوى.','Great! Review mistakes to grow stronger.')+'</p>'+bar(pScore,pAnswered)+'<div class="actions" style="justify-content:center">'+choose('redo',tr('تحدٍّ جديد','New challenge'),'secondary')+choose('mistakes',tr('راجع أخطائي','Review my mistakes'))+'</div></section>';
 }
 function renderPractice(){
- SpeechTutor.stop();let q=practiceList[pIndex];
+ SpeechTutor.stop();persistPractice();let q=practiceList[pIndex];
  const filters='<div class="filters"><div class="filter"><label for="topicFilter">'+tr('الدرس','Lesson')+'</label>'+selectHTML('topicFilter',[['all',tr('كل الدروس','All lessons')],...topics.map(x=>[x[0],topicLabel(x[0])])],practiceTopic)+'</div><div class="filter"><label for="typeFilter">'+tr('نوع السؤال','Question type')+'</label>'+selectHTML('typeFilter',[['all',tr('كل الأنواع','All types')],...Object.keys(TYPE_LABEL).map(t=>[t,displayType(t)])],practiceType)+'</div><div class="filter"><label for="sourceFilter">'+tr('المصدر','Source')+'</label>'+selectHTML('sourceFilter',sourceOptions(),practiceSource)+'</div></div>';
- const quiz=q?'<div class="quiz-card"><div class="progress-top"><span>'+tr('سؤال '+(pIndex+1)+' من '+practiceList.length,'Question '+(pIndex+1)+' of '+practiceList.length)+'</span><span>⭐ '+pScore+' / '+pAnswered+'</span></div>'+bar(pIndex+Number(checked),practiceList.length)+questionHtml(q,currentOptions,selected,checked)+(hinted&&!checked?'<div class="hint"><strong>'+tr('💡 تلميح','💡 Hint')+'</strong><p>'+content(q.hint,englishQA[qIndex(q)][0])+'</p></div>':'')+(checked?'<div class="feedback '+(selected===q.answer?'':'wrong')+'" role="status"><strong>'+tr(selected===q.answer?'أحسنت! نجمة لك ⭐':'محاولة شجاعة! لنتعلم من الخطأ 🌱',selected===q.answer?'Well done! A star for you ⭐':'Brave try! Let’s learn from the mistake 🌱')+'</strong>'+answerSummary(q,selected)+whyExplanation(q)+'</div>'+SpeechTutor.toolbar('feedback',q.id):'')+'<div class="quiz-bottom">'+(!checked?choose('hint',tr('💡 تلميح','💡 Hint'),'white-btn'):reviewLessonBtn(q))+(checked?choose('next-practice',pIndex+1===practiceList.length?tr('شاهد النتيجة','See result'):tr('السؤال التالي','Next question'),'secondary'):'<button class="secondary" data-action="check" '+(selected===null?'disabled':'')+'>'+tr('✓ تحقّق من إجابتي','✓ Check my answer')+'</button>')+'</div><div class="source">'+esc(sourceLabel(q))+'</div></div>':practiceList.length?practiceSummary():'<div class="center-box exam-intro"><div class="medal">🌟</div><h2>'+tr('لا توجد أسئلة بهذه الخيارات.','No questions match these filters.')+'</h2><p>'+tr('جرّب اختيار مصدر أو درس آخر.','Try another source or lesson.')+'</p>'+choose('clear-filters',tr('العودة لأسئلة الاختبار','Back to exam-scope questions'),'secondary')+'</div>';
- app.innerHTML='<div class="practice-shell">'+heading(tr('🧩 تدرّب واكسب نجومًا','🧩 Practice and earn stars'),tr('اختر، وصّل، أكمل، ثم تحقّق من إجابتك. تعلّم من كل محاولة!','Choose, match, fill the gap, and check. Learn from every try!'))+filters+quiz+'</div>';
+ const quiz=q?'<div class="quiz-card">'+practiceCounters()+bar(pAnswered,practiceList.length)+questionHtml(q,currentOptions,selected,checked)+(hinted&&!checked?'<div class="hint"><strong>'+tr('💡 تلميح','💡 Hint')+'</strong><p>'+content(q.hint,englishQA[qIndex(q)][0])+'</p></div>':'')+(checked?'<div class="feedback '+(selected===q.answer?'':'wrong')+'" role="status"><strong>'+tr(selected===q.answer?'أحسنت! نجمة لك ⭐':'محاولة شجاعة! لنتعلم من الخطأ 🌱',selected===q.answer?'Well done! A star for you ⭐':'Brave try! Let’s learn from the mistake 🌱')+'</strong>'+answerSummary(q,selected)+whyExplanation(q)+'</div>'+SpeechTutor.toolbar('feedback',q.id):'')+'<div class="quiz-bottom">'+(!checked?choose('hint',tr('💡 تلميح','💡 Hint'),'white-btn'):reviewLessonBtn(q))+(checked?choose('next-practice',pIndex+1===practiceList.length?tr('شاهد النتيجة','See result'):tr('السؤال التالي','Next question'),'secondary'):'<button class="secondary" data-action="check" '+(selected===null?'disabled':'')+'>'+tr('✓ تحقّق من إجابتي','✓ Check my answer')+'</button>')+'</div><div class="source">'+esc(sourceLabel(q))+'</div></div>':practiceList.length?practiceSummary():'<div class="center-box exam-intro"><div class="medal">🌟</div><h2>'+tr('لا توجد أسئلة بهذه الخيارات.','No questions match these filters.')+'</h2><p>'+tr('جرّب اختيار مصدر أو درس آخر.','Try another source or lesson.')+'</p>'+choose('clear-filters',tr('العودة لأسئلة الاختبار','Back to exam-scope questions'),'secondary')+'</div>';
+ app.innerHTML='<div class="practice-shell">'+heading(tr('🧩 تدرّب واكسب نجومًا','🧩 Practice and earn stars'),tr('اختر، وصّل، أكمل، ثم تحقّق من إجابتك. تعلّم من كل محاولة!','Choose, match, fill the gap, and check. Learn from every try!'))+filters+'<div class="practice-session-tools"><small>'+tr('هذه الجلسة تُحفظ تلقائيًا. تغيير اللغة أو العودة للفلتر نفسه لا يغيّر النتيجة أو ترتيب الأسئلة.','This session is saved automatically. Switching languages or returning to the same filter keeps the score and question order.')+'</small>'+choose('practice-reset',tr('↻ تحدٍ جديد','↻ New challenge'),'white-btn')+'</div>'+quiz+'</div>';
 }
 function practiceBySource(source){
  practiceTopic='all';practiceType='all';practiceSource=source;resetPractice();setView('practice');
@@ -1233,7 +1440,7 @@ document.getElementById('languageSelect').addEventListener('change',e=>{
  try{localStorage.setItem('ict-language-v2',locale)}catch{}
  refreshLanguage();
 });
-applyLanguage();Profile.updateHeader();setView('home');
+restorePracticePreferences();applyLanguage();Profile.updateHeader();setView('home');
 </script>
 </body>
 </html>

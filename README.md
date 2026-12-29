@@ -32,3 +32,7 @@ Open `index.html` in a recent browser. The site is self-contained and includes i
 ### Parent report / تقرير ولي الأمر
 
 The new Parent tab tracks the latest result and coverage for each lesson, answer accuracy, unresolved and corrected mistakes, targeted practice, and the last 100 mock exam attempts with score comparisons. Each new exam saves the selected answer and outcome for every question. Legacy scores and mistakes remain available; details not recorded by earlier versions are not fabricated. Student profile and results remain in the current browser's local storage. The report supports Arabic, English and mixed modes and can be printed or saved as PDF using the browser.
+
+### Responsive layout and stable practice sessions
+
+The layout reflows at narrower viewport widths and on zoom/orientation changes, including wrapping navigation, responsive question choices and reports. Practice now shows separate fixed-denominator Question, Answered, Correct and Incorrect counters. Each filter combination saves its question order, selected answers, score and current position locally; only a deliberate new challenge restarts it. The current 112-question bank and all seven official-scope practice models are unchanged. Each in-scope lesson includes a concise bilingual command reference, integrated into its audio explanation. Optional Inkscape and GeoGebra definitions are clearly marked outside the Mega Quiz scope.
